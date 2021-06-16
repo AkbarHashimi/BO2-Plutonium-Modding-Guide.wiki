@@ -2,4 +2,4 @@
 
 ### Topics:
 
-###### - arrays
+- Arrays
