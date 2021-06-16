@@ -1,1 +1,6 @@
-#GSC Basic Syntax
+# GSC Basic Syntax
+
+### Topics:
+
+- Arrays
+- 
