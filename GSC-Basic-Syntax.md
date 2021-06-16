@@ -1,0 +1,1 @@
+#GSC Basic Syntax
