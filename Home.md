@@ -13,8 +13,8 @@ Here is a directory of all things GSC:
 
 
 
-Note: This is not original content. I basically ripped content from wikis and sources. I just attempted to put all the information into one wiki instead of several websites to visit.
-credit goes to:
+Note: This is not original content. I basically ripped content from wikis and sources. I just attempted to put all the information into one wiki instead of several websites to visit. <br/>
+Credit goes to:
 
 zeroy - for the zeroy wiki
 <br/>
