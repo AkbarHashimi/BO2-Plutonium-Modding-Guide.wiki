@@ -1,8 +1,8 @@
-Welcome to the BO2-plutonium-gsc-guide wiki!
+Welcome to the BO2-plutonium-modding wiki!
 
 
 
-Here is a directory of all things GSC:
+Here is a directory of all things modding:
 
 [gsc-basic-syntax](GSC-Basic-Syntax)  
 
