@@ -4,7 +4,9 @@ Welcome to the BO2-plutonium-modding wiki!
 
 Here is a directory of all things modding:
 
-[gsc-basic-syntax](GSC-Basic-Syntax)  
+## GSC:
+
+- [gsc-basic-syntax](GSC-Basic-Syntax)  
 
 <br/>
 <br/>
