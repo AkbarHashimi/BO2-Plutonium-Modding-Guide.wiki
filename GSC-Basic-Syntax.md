@@ -7,6 +7,7 @@
 - [Comments](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#comments)
 - [Structs](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#structs)
 
+
 ### Variables
 
 ### Arrays
