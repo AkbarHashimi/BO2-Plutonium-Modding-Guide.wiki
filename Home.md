@@ -17,7 +17,9 @@ Note: This is not original content. I basically ripped content from wikis and so
 credit goes to:
 
 zeroy - for the zeroy wiki
+<br/>
 Mikz
+<br/>
 Birchy
-
+<br/>
 They have given me the knowledge to create this wiki. If you feel you need a mention here let me know!
