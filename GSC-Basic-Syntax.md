@@ -2,7 +2,7 @@
 
 ### Topics:
 
-- [Arrays](insert link here)
+- [Arrays](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#arrays)
 
 
 <br/>
