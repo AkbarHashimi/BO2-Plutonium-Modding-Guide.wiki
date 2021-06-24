@@ -1,4 +1,3 @@
-# GSC Basic Syntax
 
 ### Topics:
 
