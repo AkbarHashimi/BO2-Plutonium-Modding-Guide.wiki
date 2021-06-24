@@ -12,6 +12,17 @@
 
 ### Variables
 
+Variables are basically a way to store data. Data usually comes in different types:
+- int (integer or whole number)
+- float/double (decimal number)
+- bool (boolean or True or False)
+- string (text)
+- undefined (special to GSC)
+
+GSC is loosely-typed, meaning when you create a new variable you do not need to state its type. Here is an example:
+
+``` words_variable = "hello"; ```
+
 ### Arrays
 
 ### Comments
