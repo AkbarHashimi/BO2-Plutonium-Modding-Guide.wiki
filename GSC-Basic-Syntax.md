@@ -25,11 +25,16 @@ GSC is loosely-typed, meaning when you create a new variable (also know as **dec
 
 **Special Case: Undefined Type**:
 
-In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined.
+In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined. This is usually used to prevent errors and crashes by checking if a variable exists or does not contain data anymore before attempting to use that variable.
 
 ### Arrays
 
+Arrays are a way to store data like variables, but can store more than 1 value at a time. 
+Arrays are like an ordered list with positions (index) and 
+
 Array Example:
+
+Lets call this array NumbersArray:
 
 | Index(Position)         | Element(Data Value)       |
 | ------------- | ------------- |
