@@ -29,6 +29,8 @@ In GSC, if a variable does not exist or is not initialized (contains data in it)
 
 ### Arrays
 
+[image-of-array](https://docs.oracle.com/javase/tutorial/figures/java/objects-tenElementArray.gif)
+
 ### Comments
 
 ### Structs
