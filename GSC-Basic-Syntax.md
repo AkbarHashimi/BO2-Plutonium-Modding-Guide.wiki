@@ -19,9 +19,13 @@ Variables are basically a way to store data. Data usually comes in different typ
 - string (text)
 - undefined (special to GSC)
 
-GSC is loosely-typed, meaning when you create a new variable you do not need to state its type. Here is an example:
+GSC is loosely-typed, meaning when you create a new variable (also know as **declaring**) you do not need to state its type. Here is an example:
 
 ``` words_variable = "hello"; ```
+
+**Special Case: Undefined Type**:
+
+In GSC, if a variable does not exist or is not defined, the data type of that variable is undefined. undefined means that there is no data stored in that variable, as if its contents were wiped or never existed at all.
 
 ### Arrays
 
