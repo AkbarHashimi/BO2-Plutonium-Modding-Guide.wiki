@@ -29,8 +29,10 @@ In GSC, if a variable does not exist or is not initialized (contains data in it)
 
 ### Arrays
 
+**Concept**
+
 Arrays are a way to store data like variables, but can store more than 1 value at a time. 
-Arrays are like an ordered list with positions (index) and 
+Arrays are like an ordered list with positions (index) and values (Elements).
 
 Array Example:
 
@@ -42,7 +44,7 @@ Lets call this array NumbersArray:
 | 1  | 42  |
 | 2  | 34  |
 
-
+Arrays start with 0 as their starting position, not 1. So the first index is always 0. This is common for most scripting/programming languages. Another thing is that this array contains 3 elements: 69, 42, and 34.
 
 ### Comments
 
