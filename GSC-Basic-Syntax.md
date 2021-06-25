@@ -25,7 +25,7 @@ GSC is loosely-typed, meaning when you create a new variable (also know as **dec
 
 **Special Case: Undefined Type**:
 
-In GSC, if a variable does not exist or is not defined, the data type of that variable is undefined. undefined means that there is no data stored in that variable, as if its contents were wiped or never existed at all.
+In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined.
 
 ### Arrays
 
