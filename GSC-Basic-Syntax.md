@@ -49,3 +49,6 @@ Array Example:
 
 
 
+Sources:
+https://wiki.zeroy.com/index.php?title=Call_of_Duty_5:_Scripting_Syntax_And_Grammar#Arrays
+
