@@ -13,10 +13,10 @@
 ### Variables
 
 Variables are basically a way to store data. Data usually comes in different types:
-- int (integer or whole number)
-- float/double (decimal number)
-- bool (boolean or True or False)
-- string (text)
+- int (integer or whole number) ex: 45
+- float/double (decimal number) ex: 2.7
+- bool (boolean or True or False) ex: True
+- string (text) ex: "Hello"
 - undefined (special to GSC)
 
 GSC is loosely-typed, meaning when you create a new variable (also know as **declaring**) you do not need to state its type. Here is an example:
@@ -45,6 +45,21 @@ Lets call this array NumbersArray:
 | 2  | 34  |
 
 Arrays start with 0 as their starting position, not 1. So the first index is always 0. This is common for most scripting/programming languages. Another thing is that this array contains 3 elements: 69, 42, and 34.
+
+**String indexed arrays**
+
+In GSC, arrays can also be indexed with strings. Here is an example:
+
+Let us call this array TimeOfDayArray.
+
+| index | element |
+| ------ | ----- |
+| "morning" | 4.25 |
+| "day" | 16.25 |
+| "night" | 21.25 |
+
+
+
 
 ### Comments
 
