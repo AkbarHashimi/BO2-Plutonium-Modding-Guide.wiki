@@ -83,6 +83,7 @@ Let us call this array TimeOfDayArray.
 
 ```
 
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 ### Comments
 
@@ -98,13 +99,20 @@ Comments are a way to type something without having it checked for errors or be 
 */
 
 ```
+
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
 ### Structs
+
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 ### Execution Flow
 
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
 ### Threads
 
-
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 **Sources:** <br/>
 https://wiki.zeroy.com/index.php?title=Call_of_Duty_5:_Scripting_Syntax_And_Grammar#Arrays
