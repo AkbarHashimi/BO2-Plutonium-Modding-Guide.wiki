@@ -27,6 +27,8 @@ GSC is loosely-typed, meaning when you create a new variable (also know as **dec
 
 In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined. This is usually used to prevent errors and crashes by checking if a variable exists or does not contain data anymore before attempting to use that variable.
 
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
 ### Arrays
 
 **Concept:**
