@@ -58,6 +58,8 @@ Arrays start with 0 as their starting position, not 1. So the first index is alw
 
 ```
 
+The first line is creating an empty array. The second line creates a new element (69) at the index 0. The third and fourth line do a similar thing, which is add a new element at a new position(index).
+
 **String indexed arrays**
 
 In GSC, arrays can also be indexed with strings. Here is an example:
