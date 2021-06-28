@@ -48,6 +48,16 @@ Lets call this array NumbersArray:
 
 Arrays start with 0 as their starting position, not 1. So the first index is always 0. This is common for most scripting/programming languages. Another thing is that this array contains 3 elements: 69, 42, and 34.
 
+**Code:**
+
+``` 
+    NumbersArray = []; 
+    NumbersArray[0] = 69;
+    NumbersArray[1] = 42;
+    NumbersArray[2] = 34;
+
+```
+
 **String indexed arrays**
 
 In GSC, arrays can also be indexed with strings. Here is an example:
@@ -61,6 +71,15 @@ Let us call this array TimeOfDayArray.
 | "night" | 21.25 |
 
 
+**Code:**
+
+``` 
+    NumbersArray = []; 
+    NumbersArray["morning"] = 4.25;
+    NumbersArray["day"] = 16.25;
+    NumbersArray["night"] = 21.25;
+
+```
 
 
 ### Comments
