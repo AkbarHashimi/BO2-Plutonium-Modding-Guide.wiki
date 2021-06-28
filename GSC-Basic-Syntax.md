@@ -86,6 +86,18 @@ Let us call this array TimeOfDayArray.
 
 ### Comments
 
+Comments are a way to type something without having it checked for errors or be compiled.
+
+```
+
+// This is a single line comment
+
+/* 
+   This is a multi-line comment
+   pretty sweet, right?
+*/
+
+```
 ### Structs
 
 ### Execution Flow
