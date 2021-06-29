@@ -76,7 +76,7 @@ There is another way to do this same thing:
 ```
 
 The first line of code is the same. The second line is more confusing. 
-the code ``` NumbersArray.size ``` means the size of the array called "NumbersArray". During the second line, ``` NumbersArray.size ``` is equal to zero, because the array was empty before this code was run. This replaces the need to type ``` NumbersArray[0] = 69; ``` .On the third line, ``` NumbersArray.size ``` has a value of 1. The last line ``` NumbersArray.size ``` has a value of 2.
+the code ``` NumbersArray.size ``` means the size of the array called "NumbersArray". During the second line, ``` NumbersArray.size ``` is equal to zero, because the array was empty before this code was run. This replaces the need to type ``` NumbersArray[0] = 69; ``` . On the third line, ``` NumbersArray.size ``` has a value of 1. The last line ``` NumbersArray.size ``` has a value of 2.
 
 
 **String indexed arrays**
