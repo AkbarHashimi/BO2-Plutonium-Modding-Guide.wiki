@@ -29,7 +29,7 @@ In GSC, if a variable does not exist or is not initialized (contains data in it)
 
 **Some types are able to be used together:**
 
-You can mix integers and strings, it will treat the integer as if it was a string: (this was ripped from zeroy wiki)
+You can mix integers and strings, it will treat the integer as if it was a string: (this example was ripped from zeroy wiki)
 
 ```
 
