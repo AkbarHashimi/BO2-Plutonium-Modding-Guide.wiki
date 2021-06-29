@@ -15,17 +15,32 @@
 Variables are basically a way to store data. Data usually comes in different types:
 - int (integer or whole number) ex: 45
 - float/double (decimal number) ex: 2.7
-- bool (boolean or True or False) ex: True
+- bool (boolean or true or false) ex: true
 - string (text) ex: "Hello"
 - undefined (special to GSC)
 
-GSC is loosely-typed, meaning when you create a new variable (also know as **declaring**) you do not need to state its type. Here is an example:
+GSC is loosely-typed, meaning when you create a new variable (also know as **declaring**) you do not need to state its type. All you do give the variable a name and a value Here is an example:
 
 ``` words_variable = "hello"; ```
 
 **Special Case: Undefined Type**:
 
 In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined. This is usually used to prevent errors and crashes by checking if a variable exists or does not contain data anymore before attempting to use that variable.
+
+**Some types are able to be used together:**
+
+You can mix integers and strings, it will treat the integer as if it was a string: (this was ripped from zeroy wiki)
+
+```
+
+// set the variable to var_int concatenated as a string onto the end of var_string
+var_compound_string = var_string + var_int;
+
+// the == operator signifies the value of var_compound_string must be the same as "test_string7"
+if ( var_compound_string == "test_string7" )
+    return true;
+
+```
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
