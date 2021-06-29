@@ -62,6 +62,23 @@ Arrays start with 0 as their starting position, not 1. So the first index is alw
 
 The first line is creating an empty array. The second line creates a new element (69) at the index 0. The third and fourth line do a similar thing, which is add a new element at a new position(index).
 
+There is another way to do this same thing:
+
+**Code:**
+
+```  
+
+     NumbersArray = []; 
+     NumbersArray[NumbersArray.size] = 69;
+     NumbersArray[NumbersArray.size] = 42;
+     NumbersArray[NumbersArray.size] = 34;
+
+```
+
+The first line of code is the same. The second line is more confusing. 
+the code ``` NumbersArray.size ``` means the size of the array called "NumbersArray". During the second line, ``` NumbersArray.size ``` is equal to zero, because the array was empty before this code was run. This replaces the need to type ``` NumbersArray[0] = 69; ``` .On the third line, ``` NumbersArray.size ``` has a value of 1. The last line ``` NumbersArray.size ``` has a value of 2.
+
+
 **String indexed arrays**
 
 In GSC, arrays can also be indexed with strings. Here is an example:
