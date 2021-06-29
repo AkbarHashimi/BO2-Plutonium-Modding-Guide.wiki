@@ -117,6 +117,18 @@ Let us call this array TimeOfDayArray.
 
 ```
 
+**You can mix types of data stored in an array:**
+
+``` 
+    myarray = [];
+    myarray[myarray.size] = 1;
+    myarray[myarray.size] = false;
+    myarray[myarray.size] = 3;
+    myarray[myarray.size] = "scribblenauts";
+
+```
+
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 ### Comments
