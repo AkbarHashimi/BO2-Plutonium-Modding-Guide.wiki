@@ -6,7 +6,7 @@ Here is a directory of all things modding:
 
 ## GSC:
 
-- [gsc-basic-syntax](GSC-Basic-Syntax)  
+- [GSC-basic-syntax](GSC-Basic-Syntax)  
 - [GSC-Examples](GSC-Examples-to-Learn-From) 
 
 <br/>
