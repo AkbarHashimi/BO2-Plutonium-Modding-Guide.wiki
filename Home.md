@@ -16,13 +16,10 @@ Here is a directory of all things modding:
 
 
 
-Note: This is not original content. I basically ripped content from wikis and sources. I just attempted to put all the information into one wiki instead of several websites to visit. <br/>
-Credit goes to:
-
-zeroy - for the zeroy wiki
-<br/>
-Mikz
-<br/>
-Birchy
-<br/>
-They have given me the knowledge to create this wiki. If you feel you need a mention here let me know!
+# Sources 
+- This is the sources that i pulled together from different websites
+# Links
+- [Plutonium-discord](https://discord.gg/wXnHpE5EUS}
+- [zeroy-wiki](https://wiki.zeroy.com/index.php?title=Main_Page)
+- birchy#1125
+- mikz#3664
