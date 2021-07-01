@@ -117,7 +117,29 @@ Let us call this array TimeOfDayArray.
 
 ```
 
-here the index are strings: "morning", "day", "night".
+here the index are strings: "morning", "day", "night". If you find that an array is indexed by strings but you still want to use a numbered index, use the function getArrayKeys(). getArrayKeys() will take an array that is indexed by strings as input, then will return or output an array, this array will have all the strings that were used as an index. Here is a code example:
+
+
+**Code:**
+
+``` 
+    NumbersArray = []; 
+    NumbersArray["morning"] = 4.25;
+    NumbersArray["day"] = 16.25;
+    NumbersArray["night"] = 21.25;
+
+    stringIndexArray = getArrayKeys(NumbersArray); // get an array of the strings used to index
+    
+    for (index = 0; index < NumbersArray.size; index++) 
+    {
+       iPrintLnBold( NumbersArray[ StringIndexArray[index] ] );
+    }
+    
+
+
+```
+
+
 
 **You can mix types of data stored in an array:**
 
