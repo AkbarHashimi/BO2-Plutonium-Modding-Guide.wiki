@@ -157,7 +157,7 @@ If this part seems confusing to you, read the for-loop section in [Execution Flo
 
 
 
-**You can mix types of data stored in an array:**
+**Note: You can mix types of data stored in an array:**
 
 ``` 
     myarray = [];
