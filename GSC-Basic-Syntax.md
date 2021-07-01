@@ -117,6 +117,8 @@ Let us call this array TimeOfDayArray.
 
 ```
 
+here the index are strings: "morning", "day", "night".
+
 **You can mix types of data stored in an array:**
 
 ``` 
