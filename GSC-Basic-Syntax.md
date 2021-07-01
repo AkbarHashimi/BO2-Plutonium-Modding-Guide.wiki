@@ -139,7 +139,17 @@ here the index are strings: "morning", "day", "night". If you find that an array
 
 ```
 
-First we defined ```NumbersArray``` and filled it with values. Next we used the function ```getArrayKeys()``` on ```NumbersArray```. This gave us an array that looks like this:
+**Output:**
+
+```
+     16.25
+     4.25
+     21.25
+
+```
+
+
+In our code we first defined ```NumbersArray``` and filled it with values. Next we used the function ```getArrayKeys()``` on ```NumbersArray```. This gave us an array that looks like this:
 
 | index | element |
 | ------ | ----- |
