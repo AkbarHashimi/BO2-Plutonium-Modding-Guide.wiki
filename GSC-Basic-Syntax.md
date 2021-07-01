@@ -49,7 +49,7 @@ if ( var_compound_string == "test_string7" )
 **Concept:**
 
 Arrays are a way to store data like variables, but can store more than 1 value at a time. 
-Arrays are like an ordered list with positions (index) and values (Elements).
+Arrays are like an ordered list with positions (index) and values (Elements). In GSC, array can expand its capacity (the amount of data stored).
 
 Array Example:
 
