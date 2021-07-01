@@ -143,9 +143,12 @@ First we defined ```NumbersArray``` and filled it with values. Next we used the 
 
 | index | element |
 | ------ | ----- |
-| 0 | "morning" |
-| 1 | "day" |
+| 0 | "day" |
+| 1 | "morning" |
 | 2 | "night" |
+
+Note: The strings used to index like ```"day"``` and ```"morning"``` are ordered in alphabetical order in this array.
+This tells you that when using getArrayKeys(), the array it returns will be sorted in alphabetical order.
 
 ``` stringIndexArray = getArrayKeys(NumbersArray); ``` 
 
