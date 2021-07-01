@@ -98,41 +98,41 @@ the code ``` NumbersArray.size ``` means the size of the array called "NumbersAr
 
 In GSC, arrays can also be indexed with strings. Here is an example:
 
-Let us call this array TimeOfDayArray.
+Let us call this array AlphabetArray.
 
 | index | element |
 | ------ | ----- |
-| "morning" | 4.25 |
-| "day" | 16.25 |
-| "night" | 21.25 |
+| "a" | 4.25 |
+| "b" | 16.25 |
+| "c" | 21.25 |
 
 
 **Code:**
 
 ``` 
-    NumbersArray = []; 
-    NumbersArray["morning"] = 4.25;
-    NumbersArray["day"] = 16.25;
-    NumbersArray["night"] = 21.25;
+    AlphabetArray = []; 
+    AlphabetArray["a"] = 4.25;
+    AlphabetArray["b"] = 16.25;
+    AlphabetArray["c"] = 21.25;
 
 ```
 
-here the index are strings: "morning", "day", "night". If you find that an array is indexed by strings but you still want to use a numbered index, use the function getArrayKeys(). getArrayKeys() will take an array that is indexed by strings as input, then will return or output an array, this array will have all the strings that were used as an index. Here is a code example:
+here the index are strings: "a", "b", "c". If you find that an array is indexed by strings but you still want to use a numbered index, use the function getArrayKeys(). getArrayKeys() will take an array that is indexed by strings as input, then will return or output an array, this array will have all the strings that were used as an index. Here is a code example:
 
 
 **Code:**
 
 ``` 
-    NumbersArray = []; 
-    NumbersArray["morning"] = 4.25;
-    NumbersArray["day"] = 16.25;
-    NumbersArray["night"] = 21.25;
+    AlphabetArray= []; 
+    AlphabetArray["a"] = 4.25;
+    AlphabetArray["b"] = 16.25;
+    AlphabetArray["c"] = 21.25;
 
-    stringIndexArray = getArrayKeys(NumbersArray); // get an array of the strings used to index
+    stringIndexArray = getArrayKeys(AlphabetArray); // get an array of the strings used to index
     
-    for (index = 0; index < NumbersArray.size; index++) 
+    for (index = 0; index < AlphabetArray.size; index++) 
     {
-       iPrintLnBold( NumbersArray[ stringIndexArray[index] ] );
+       iPrintLnBold( AlphabetArray[ stringIndexArray[index] ] );
     }
     
 
@@ -145,26 +145,30 @@ here the index are strings: "morning", "day", "night". If you find that an array
      16.25
      4.25
      21.25
+     16.25
+     4.25
+     21.25
+     // this goes on for
 
 ```
 
 
-In our code we first defined ```NumbersArray``` and filled it with values. Next we used the function ```getArrayKeys()``` on ```NumbersArray```. This gave us an array that looks like this:
+In our code we first defined ```AlphabetArray``` and filled it with values. Next we used the function ```getArrayKeys()``` on ```AlphabetArray```. This gave us an array that looks like this:
 
 | index | element |
 | ------ | ----- |
-| 0 | "day" |
-| 1 | "morning" |
-| 2 | "night" |
+| 0 | "c" |
+| 1 | "b" |
+| 2 | "a" |
 
-Note: The strings used to index like ```"day"``` and ```"morning"``` are ordered in alphabetical order in this array.
-This tells you that when using getArrayKeys(), the array it returns will be sorted in alphabetical order.
+Note: The strings used to index like ```"a"``` and ```"b"``` are ordered in reverse-alphabetical order in this array.
+This tells you that when using getArrayKeys(), the array it returns will be sorted in reverse-alphabetical order.
 
-``` stringIndexArray = getArrayKeys(NumbersArray); ``` 
+``` stringIndexArray = getArrayKeys(AlphabetArray); ``` 
 
 On this line we took the array above and stored it in the array called ```stringIndexArray```.
 
-Lastly we did a for-loop to allow us to go through both arrays ( ```stringIndexArray``` and ```NumbersArray```).
+Lastly we did a for-loop to allow us to go through both arrays ( ```stringIndexArray``` and ```AlphabetArray```).
 If this part seems confusing to you, read the for-loop section in [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#execution-flow).
 
 
