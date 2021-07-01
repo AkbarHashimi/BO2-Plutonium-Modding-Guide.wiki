@@ -132,12 +132,28 @@ here the index are strings: "morning", "day", "night". If you find that an array
     
     for (index = 0; index < NumbersArray.size; index++) 
     {
-       iPrintLnBold( NumbersArray[ StringIndexArray[index] ] );
+       iPrintLnBold( NumbersArray[ stringIndexArray[index] ] );
     }
     
 
 
 ```
+
+First we defined ```NumbersArray``` and filled it with values. Next we used the function ```getArrayKeys()``` on ```NumbersArray```. This gave us an array that looks like this:
+
+| index | element |
+| ------ | ----- |
+| 0 | "morning" |
+| 1 | "day" |
+| 2 | "night" |
+
+``` stringIndexArray = getArrayKeys(NumbersArray); ``` 
+
+On this line we took the array above and stored it in the array called ```stringIndexArray```.
+
+Lastly we did a for-loop to allow us to go through both arrays ( ```stringIndexArray``` and ```NumbersArray```).
+If this part seems confusing to you, read the for-loop section in [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#execution-flow).
+
 
 
 
