@@ -179,7 +179,7 @@ Here is a chart for getArrayKeys() and how it determines what order the array of
 | 2 | Numbers 0-9 (Reverse Order / Highest number first) |
 | 3 | Lower Case Letters (Reverse-Alphabetical Order)  |
 
-It is always helpful to refer to an [ascii-table](http://www.asciitable.com/)
+It is always helpful to refer to an [ascii-table](http://www.asciitable.com/). The ASCII table has an incorrect order but is helpful for finding characters in a certain group and what priority they will be. For example: "a" has an ascii decimal value of 97, "z" has an ascii decimal value of 122. Since getArrayKeys() operates in reverse order, "z" will be first and "a" second.
 
 **Note: You can mix types of data stored in an array:**
 
