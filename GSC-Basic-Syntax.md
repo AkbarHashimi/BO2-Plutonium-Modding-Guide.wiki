@@ -173,13 +173,16 @@ If this part seems confusing to you, read the for-loop section in [Execution Flo
 
 Here is a chart for getArrayKeys() and how it determines what order the array of keys ("strings") will be:
 
-| priority (smaller/top means more important) | string data |
+| priority (smaller/top means appears first) | string data |
 | ------ | ----- |
-| 1 | Capital Letters (Reverse-Alphabetical Order)  |
-| 2 | Numbers 0-9 (Reverse Order / Highest number first) |
-| 3 | Lower Case Letters (Reverse-Alphabetical Order)  |
+| 1 | Symbols: "{" to "~" (Reverse-Order) (Ascii decimal values: 123 to 126)  |
+| 2 | Symbols: "[" to "`" (Reverse-Order) (Ascii decimal values: 91 to 96)  |
+| 3 | Symbols: ":" to "@" (Reverse-Order) (Ascii decimal values: 58 to 64)  |
+| 4 | Capital Letters (Reverse-Alphabetical Order)  |
+| 5 | Numbers 0-9 (Reverse Order / Highest number first) |
+| 6 | Lower Case Letters (Reverse-Alphabetical Order)  |
 
-It is always helpful to refer to an [ascii-table](http://www.asciitable.com/). The ASCII table has an incorrect order but is helpful for finding characters in a certain group and what priority they will be. For example: "a" has an ascii decimal value of 97, "z" has an ascii decimal value of 122. Since getArrayKeys() operates in reverse order, "z" will be first and "a" second.
+It is always helpful to refer to an [ascii-table](http://www.asciitable.com/). The ASCII table has an incorrect order but is helpful for finding characters in a certain group (such as alphabetical characters or numbers 0-9) and what priority they will be. For example: "a" has an ascii decimal value of 97, "z" has an ascii decimal value of 122. Since getArrayKeys() operates in reverse order, "z" will be first and "a" second.
 
 **Note: You can mix types of data stored in an array:**
 
