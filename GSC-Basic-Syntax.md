@@ -179,6 +179,7 @@ Here is a chart for getArrayKeys() and how it determines what order the array of
 | 2 | Numbers 0-9 (Reverse Order / Highest number first) |
 | 3 | Lower Case Letters (Reverse-Alphabetical Order)  |
 
+It is always helpful to refer to an [ascii-table](http://www.asciitable.com/)
 
 **Note: You can mix types of data stored in an array:**
 
@@ -225,4 +226,5 @@ Comments are a way to type something without having it checked for errors or be 
 
 **Sources:** <br/>
 https://wiki.zeroy.com/index.php?title=Call_of_Duty_5:_Scripting_Syntax_And_Grammar#Arrays
+[ascii-table](http://www.asciitable.com/)
 
