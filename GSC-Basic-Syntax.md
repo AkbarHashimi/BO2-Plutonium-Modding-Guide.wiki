@@ -23,6 +23,23 @@ GSC is loosely-typed, meaning when you create a new variable (also know as **dec
 
 ``` words_variable = "hello"; ```
 
+**Note: You can always change the data type of a variable:**
+
+```
+     strText = "Hello";
+     iPrintLnBold(strText);
+     strText = 1;
+     iPrintLnBold(strText);
+
+```
+
+**Output:**
+
+```
+     Hello
+     1
+```
+
 **Special Case: Undefined Type**:
 
 In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined. This is usually used to prevent errors and crashes by checking if a variable exists or does not contain data anymore before attempting to use that variable.
