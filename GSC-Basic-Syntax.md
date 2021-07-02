@@ -148,7 +148,7 @@ here the index are strings: "a", "b", "c". If you find that an array is indexed 
      16.25
      4.25
      21.25
-     // this goes on for
+     // this goes on forever
 
 ```
 
@@ -171,7 +171,13 @@ On this line we took the array above and stored it in the array called ```string
 Lastly we did a for-loop to allow us to go through both arrays ( ```stringIndexArray``` and ```AlphabetArray```).
 If this part seems confusing to you, read the for-loop section in [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#execution-flow).
 
+Here is a chart for getArrayKeys() and how it determines what order the array of keys ("strings") will be:
 
+| priority (smaller/top means more important) | string data |
+| ------ | ----- |
+| 1 | Capital Letters (Reverse-Alphabetical Order)  |
+| 2 | Numbers 0-9 (Reverse Order / Highest number first) |
+| 3 | Lower Case Letters (Reverse-Alphabetical Order)  |
 
 
 **Note: You can mix types of data stored in an array:**
