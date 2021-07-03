@@ -295,6 +295,33 @@ In the first line of code, we made ```student``` become a struct with the functi
     69
 ```
 
+**Note: Structs can have other structs as data members**
+
+**Code:**
+
+``` 
+
+    student = spawnStruct();
+
+    teacher = spawnStruct();
+  
+    student.name = "bob";
+    teacher.name = "barker";
+    teacher.pupil = student;
+
+  
+  
+    iPrintLnBold(teacher.name);
+    iPrintLnBold("the student of " + teacher.name + " is " + teacher.pupil.name);
+
+```
+
+**Output:**
+
+``` 
+    the student of barker is bob
+```
+
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
