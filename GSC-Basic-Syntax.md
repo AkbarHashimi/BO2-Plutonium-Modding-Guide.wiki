@@ -258,6 +258,44 @@ A struct is a way to store multiple pieces of data into one variable. Here is a 
 
 In the first line of code, we made ```student``` become a struct with the function ```spawnStruct()```. Next we created a data member (basically another variable contained within ```student``` called ```name```. We use the "." to tell the compiler that ```name``` is a data member of the struct ```student```. Next line creates a data member called ```id```. The next two lines print to the screen ```student.name``` and ```student.id```.
 
+**Note: Structs can have arrays as data members**
+
+**Code:**
+
+``` 
+
+    student = spawnStruct();
+    student.nameArray = [];
+    student.idArray = [];
+
+    student.nameArray[0] = "bob";
+    student.nameArray[1] = "jill";
+    student.nameArray[2] = "roxanne";
+  
+    student.idArray[0] = 21;
+    student.idArray[1] = 39;
+    student.idArray[2] = 69;
+
+    for (index = 0; index < student.nameArray.size; index++)
+    {
+      iPrintLnBold(student.nameArray[index]);
+      iPrintLnBold(student.idArray[index]);
+    }
+
+```
+
+**Output:**
+
+``` 
+    bob
+    21
+    jill
+    39
+    roxanne
+    69
+```
+
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 ### Execution Flow
