@@ -235,6 +235,29 @@ Comments are a way to type something without having it checked for errors or be 
 
 ### Structs
 
+A struct is a way to store multiple pieces of data into one variable. Here is a code example:
+
+**Code:**
+
+``` 
+    student = spawnStruct(); //initializes struct
+    student.name = "Joe Clown";
+    student.id = 1;
+
+    iPrintLnBold(student.name);
+    iPrintLnBold(student.id);
+
+```
+
+**Output:**
+
+``` 
+    Joe Clown
+    1
+```
+
+In the first line of code, we made ```student``` become a struct with the function ```spawnStruct()```. Next we created a data member (basically another variable contained within ```student``` called ```name```. We use the "." to tell the compiler that ```name``` is a data member of the struct ```student```. Next line creates a data member called ```id```. The next two lines print to the screen ```student.name``` and ```student.id```.
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 ### Execution Flow
