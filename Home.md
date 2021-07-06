@@ -21,6 +21,6 @@ Here is a directory of all things modding:
 ## Links
 - [Plutonium discord](https://discord.gg/wXnHpE5EUS)
 - [zeroy wiki](https://wiki.zeroy.com/index.php?title=Main_Page)
+- http://www.asciitable.com
 - birchy#1125
 - mikz#3664
-- http://www.asciitable.com
