@@ -18,7 +18,7 @@ Here is a directory of all things modding:
 
 # Sources 
 - This is the sources that i pulled together from different websites
-# Links
+## Links
 - [Plutonium-discord](https://discord.gg/wXnHpE5EUS)
 - [zeroy-wiki](https://wiki.zeroy.com/index.php?title=Main_Page)
 - birchy#1125
