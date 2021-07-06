@@ -355,7 +355,3 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
-**Sources:** <br/>
-https://wiki.zeroy.com/index.php?title=Call_of_Duty_5:_Scripting_Syntax_And_Grammar#Arrays
-[ascii-table](http://www.asciitable.com/)
-
