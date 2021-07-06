@@ -16,6 +16,7 @@
 
 <summary> Click To Expand </summary>
 
+<br/>
 Variables are basically a way to store data. Data usually comes in different types:
 - int (integer or whole number) ex: 45
 - float/double (decimal number) ex: 2.7
