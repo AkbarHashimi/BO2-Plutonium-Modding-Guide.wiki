@@ -2,7 +2,7 @@ Welcome to the BO2 plutonium modding wiki!
 
 
 
-Here is a directory of all things modding:
+Here is a directory of all the things you need to learn about GSC:
 
 ## GSC:
 
