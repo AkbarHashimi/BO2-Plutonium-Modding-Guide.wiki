@@ -70,6 +70,12 @@ if ( var_compound_string == "test_string7" )
 
 ### Arrays
 
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
 **Concept:**
 
 Arrays are a way to store data like variables, but can store more than 1 value at a time. 
@@ -223,6 +229,8 @@ It is always helpful to refer to an [ascii-table](http://www.asciitable.com/). T
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
+</details>
+
 ### Comments
 
 Comments are a way to type something without having it checked for errors or be compiled. It is meant to leave notes for yourself and others.
@@ -242,6 +250,11 @@ Comments are a way to type something without having it checked for errors or be 
 
 ### Structs
 
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
 A struct is a way to store multiple pieces of data into one variable. Here is a code example:
 
 **Code:**
@@ -331,6 +344,8 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
 ### Execution Flow
 
