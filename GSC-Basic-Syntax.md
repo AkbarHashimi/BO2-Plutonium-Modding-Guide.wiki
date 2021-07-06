@@ -354,7 +354,52 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 ### Functions
 
+<details>
 
+<summary> Click to Expand </summary>
+
+A function is a group of code statements lumped together under one name like ```AddTwoNumbers()```. These are usually created with the idea of doing one task. Functions are first defined, which means what the code describing what they do are written. Next the function is called.
+
+**Here is an Example:**
+
+``` 
+  
+  init() //entry point for program
+  {
+    wait 5; //wait 5 seconds
+
+    firstInt = 2;
+    secondInt = 3;
+
+    someNumber = AddTwoNumbers(firstInt, secondInt); //AddTwoNumbers() is called and returns the sum of the two numbers
+
+    iPrintLnBold(someNumber);
+  
+  }
+
+
+  AddTwoNumbers( number1, number2) //function definition
+  {
+  
+    return number1 + number2;
+
+  }
+
+```
+
+**Output:**
+
+``` 5 ```
+
+Let us look at ```AddTwoNumbers()``` definition. This function returns a value, the sum of ```number1``` and ```number2``` variables. 
+Going to the ```init()``` function, we first create two variables: ```firstInt``` (which has the value 2) and ```secondInt``` (value of 3). Next we have the variable ```someNumber``` which is given a value: ```AddTwoNumbers(firstInt, secondInt)```. What is happening here is that ```firstInt``` and ```secondInt``` are being passed into ```AddTwoNumbers()``` and the result (in this case was 5) is stored in the variable ```someNumber```.
+
+
+
+
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
 ### Threads
 
