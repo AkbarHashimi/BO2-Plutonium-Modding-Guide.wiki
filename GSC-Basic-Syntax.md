@@ -12,6 +12,10 @@
 
 ### Variables
 
+<details>
+
+<summary> Click To Expand </summary>
+
 Variables are basically a way to store data. Data usually comes in different types:
 - int (integer or whole number) ex: 45
 - float/double (decimal number) ex: 2.7
@@ -60,6 +64,8 @@ if ( var_compound_string == "test_string7" )
 ```
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
 ### Arrays
 
