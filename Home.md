@@ -6,8 +6,8 @@ Here is a directory of all the things you need to learn about GSC:
 
 ## GSC:
 
-- [GSC-basic-syntax](GSC-Basic-Syntax)  
-- [GSC-Examples](GSC-Examples-to-Learn-From) 
+- [GSC basic syntax](GSC-Basic-Syntax)  
+- [GSC Examples](GSC-Examples-to-Learn-From) 
 
 <br/>
 <br/>
