@@ -1,4 +1,4 @@
-Welcome to the BO2-plutonium-modding wiki!
+Welcome to the BO2 plutonium modding wiki!
 
 
 
