@@ -7,6 +7,7 @@
 - [Comments](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#comments)
 - [Structs](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#structs)
 - [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#execution-flow)
+- [Functions]()
 - [Threads](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#threads)
 
 
@@ -350,6 +351,10 @@ In the first line of code, we made ```student``` become a struct with the functi
 ### Execution Flow
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+### Functions
+
+
 
 ### Threads
 
