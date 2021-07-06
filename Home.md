@@ -23,3 +23,4 @@ Here is a directory of all things modding:
 - [zeroy wiki](https://wiki.zeroy.com/index.php?title=Main_Page)
 - birchy#1125
 - mikz#3664
+- http://www.asciitable.com
