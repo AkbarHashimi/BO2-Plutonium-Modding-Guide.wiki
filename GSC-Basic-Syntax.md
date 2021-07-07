@@ -634,5 +634,13 @@ AddTwoOrThreeNumbers( number1, number2, number3) //the second parameter is requi
 Threads
 --------------------
 
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
