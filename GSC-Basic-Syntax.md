@@ -360,9 +360,11 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 <br/>
 
-A function is a group of code statements lumped together under one name like ```AddTwoNumbers()```. These are usually created with the idea of doing one task. Functions are first defined, which means what the code describing what they do are written. Next the function is called.
+A function is a group of code statements lumped together under one name like ```AddTwoNumbers()```. These are usually created with the idea of doing one task. Functions are first defined, which means writing code that tells the function what to do. Next the function is called.
 
-**Here is an Example:**
+When functions are defined, you can give it input variables also known as parameters/arguments. 
+
+**Here is an Example of a Function:**
 
 ``` 
   
