@@ -415,7 +415,7 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 <br/>
 
-**wait** statement
+wait statement
 -------------------
 
 <details>
@@ -437,7 +437,7 @@ Of special note is the script error "script runtime warning: potential infinite 
 
 </details>
 
-**If** statements
+If statements
 ---------------------
 
 <details>
