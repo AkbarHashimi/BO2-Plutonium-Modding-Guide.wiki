@@ -504,7 +504,8 @@ All expressions in an and operation must be true for the entire expression to be
 
 </details>
 
-### Functions
+Functions
+------------
 
 <details>
 
@@ -630,7 +631,8 @@ AddTwoOrThreeNumbers( number1, number2, number3) //the second parameter is requi
 
 </details>
 
-### Threads
+Threads
+--------------------
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
