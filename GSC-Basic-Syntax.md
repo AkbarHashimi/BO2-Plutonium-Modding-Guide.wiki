@@ -503,8 +503,8 @@ All expressions in an and operation must be true for the entire expression to be
 
 </details>
 
-Switch
--------------
+### Switch
+
 
 <details>
 
@@ -536,7 +536,7 @@ switch ( level.gametype ) // check the value of level.gametype
 }
 ```
 
-Rather than use a long series of if-else-if statements, the switch statement will skip to the case statement whose value matches the value of the variable in parentheses (numerals may also be used as the parameter to the case statements), and if no matching case statement is found, execution skips to "default:". Multiple case statements can be stacked together, as seen above where default and case "war" are together, allowing multiple values to result in the same code execution. It's important to add the break statement after your list of desired statments, otherwise execution would continue on past the next case statement and execute the code there as well.
+Rather than use a long series of if-else-if statements, the switch statement will skip to the case statement whose value matches the value of the variable in parentheses (numerals may also be used as the parameter to the case statements), and if no matching case statement is found, execution skips to "default:". Multiple case statements can be stacked together, as seen above where default and case "war" are together, allowing multiple values to result in the same code execution. It's important to add the break statement after your list of desired statements, otherwise execution would continue on past the next case statement and execute the code there as well.
 
 
 
