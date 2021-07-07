@@ -409,7 +409,85 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 ### Execution Flow
 
+<details>
+
+<summary>Click to Expand </summary>
+
+<br/>
+
+**wait** statement
+-------------------
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+GSC runs once every server frame, and there are 20 server frames per second. Script can not run indefinitely each server frame and still maintain a solid 60FPS, so the wait command is offered to force execution of a given thread to cease for 1 or more frames. The wait command takes a float value as a parameter representing the number of seconds to wait:
+
+```
+wait 0.05; // waits 1/20th of a second, or 1 server frame
+wait 0.5;  // waits half a second, or 10 server frames
+wait 1;    // waits 1 second, or 20 server frames
+
+```
+
+Of special note is the script error "script runtime warning: potential infinite loop in script", which occurs when the game determines that a thread has run for too long during a single thread. This occurs either when script tries to do too many operations all at once, which can be fixed by inserting wait statements to break up the tasks across multiple frames, or when an infinite for or while loop (discussed later) run without hitting a wait statement, and again the solution is to add a wait statement. 
+
+</details>
+
+**If** statements
+---------------------
+
+<details>
+
+<summary> Click to Expand </summary>
+
+If statements are used to execute statements based on one or more conditions:
+
+```
+if ( a < b ) // if the value of a is less than the value of b
+{
+    c = b - a;
+}
+else if ( a > b ) // otherwise, if the value of a is greater than the value of b
+{
+    c = a - b;
+}
+else // otherwise, the value of a must be equal to the value of b
+{
+    c = 0;
+}
+```
+
+Here we see the setting of c to the absolute value of the difference of a and b. The first expression within the parentheses that evaluates to true will cause the statements in the braces below to be executed, and no further checking of other "else if" statements in the chain will occur. Any number of "else if" statements are optional, as well as the optional trailing else statement. Furthermore the expression in the parentheses can be compounded to test multiple things:
+
+```
+if ( !isDefined( a ) || !isDefined( b ) ) // if either a or b has yet to be declared
+{
+    c = 0;
+}
+```
+
+
+The "||" operator represents the concept of or. So in the above example if either a is not defined or b is not defined, then the statment becomes true. An interesting note is that if a is not defined, then whter b is defined will not be checked, as the expression is already known to be true. The expression could be equivalently written using the and operator "&&":
+
+```
+// again, if either a or b has yet to be declared, this time using a slightly different logic
+if ( !( isDefined( a ) && isDefined( b ) ) )
+{
+    c = 0;
+}
+```
+
+All expressions in an and operation must be true for the entire expression to be true, thus similarly to the or operator, if a is determined to not be defined, whether b is defined will not be checked as the expression is already known to be false. 
+
+</details>
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
 ### Functions
 
