@@ -430,6 +430,8 @@ Execution Flow
 
 <br/>
 
+Execution Flow (Control Flow) means to control the flow of code execution. Here are some tools to control the flow of code execution:
+
 ### wait statement
 
 
@@ -476,7 +478,7 @@ else // otherwise, the value of a must be equal to the value of b
 }
 ```
 
-Here we see the setting of c to the absolute value of the difference of a and b. The first expression within the parentheses that evaluates to true will cause the statements in the braces below to be executed, and no further checking of other "else if" statements in the chain will occur. Any number of "else if" statements are optional, as well as the optional trailing else statement. Furthermore the expression in the parentheses can be compounded to test multiple things:
+Here we see set the variable ```c``` to the absolute value of the difference of variables ```a``` and ```b```. The first expression within the parentheses that evaluates to true will cause the statements in the braces below to be executed, and no further checking of other "else if" statements in the chain will occur. Any number of "else if" statements are optional, as well as the optional trailing else statement. Furthermore the expression in the parentheses can be compounded to test multiple things:
 
 ```
 if ( !isDefined( a ) || !isDefined( b ) ) // if either a or b has yet to be declared
@@ -486,7 +488,7 @@ if ( !isDefined( a ) || !isDefined( b ) ) // if either a or b has yet to be decl
 ```
 
 
-The "||" operator represents the concept of or. So in the above example if either a is not defined or b is not defined, then the statment becomes true. An interesting note is that if a is not defined, then whether b is defined will not be checked, as the expression is already known to be true. The expression could be equivalently written using the and operator "&&":
+The "||" operator represents the concept of "or". So in the above example if either ```a``` is not defined or ```b``` is not defined, then the statement becomes true. An interesting note is that if ```a``` is not defined, then whether or not ```b``` is defined will not be checked, as the expression is already known to be true. The expression could be equivalently written using the and operator "&&":
 
 ```
 // again, if either a or b has yet to be declared, this time using a slightly different logic
@@ -494,9 +496,51 @@ if ( !( isDefined( a ) && isDefined( b ) ) )
 {
     c = 0;
 }
+
 ```
 
-All expressions in an and operation must be true for the entire expression to be true, thus similarly to the or operator, if a is determined to not be defined, whether b is defined will not be checked as the expression is already known to be false. 
+All expressions in an and operation must be true for the entire expression to be true, thus similarly to the or operator, if ```a``` is determined to not be defined, whether ```b``` is defined will not be checked as the expression is already known to be false. 
+
+</details>
+
+Switch
+-------------
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+The switch statement allows for a more compact script when you want to have multiple execution paths based on numerous possible values for a single variable:
+
+```
+switch ( level.gametype ) // check the value of level.gametype
+{
+    case "sab": // if the value of level.gametype is "sab"
+        setDvar( "ui_gametype_text", "@MP_SABOTAGE" );
+        break;
+
+    case "sd": // if the value of level.gametype is "sd"
+        setDvar( "ui_gametype_text", "@MP_SEARCH_AND_DESTROY" );
+        break;
+
+    case "dom": // if the value of level.gametype is "dom"
+        setDvar( "ui_gametype_text", "@MP_DOMINATION" );
+        break;
+
+    case "war": // if the value of level.gametype is "war"
+    default: // if the value of level.gametype is none of the values listed above
+        setDvar( "ui_gametype_text", "@MP_WAR" );
+        break;
+}
+```
+
+Rather than use a long series of if-else-if statements, the switch statement will skip to the case statement whose value matches the value of the variable in parentheses (numerals may also be used as the parameter to the case statements), and if no matching case statement is found, execution skips to "default:". Multiple case statements can be stacked together, as seen above where default and case "war" are together, allowing multiple values to result in the same code execution. It's important to add the break statement after your list of desired statments, otherwise execution would continue on past the next case statement and execute the code there as well.
+
+
+
+
 
 </details>
 
