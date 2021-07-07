@@ -1,5 +1,6 @@
 
-### Topics:
+Topics:
+------------
 
 
 - [Variables](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#variables)
@@ -12,7 +13,8 @@
 - [Threads](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#threads)
 
 
-### Variables
+Variables
+------------
 
 <details>
 
@@ -70,7 +72,8 @@ if ( var_compound_string == "test_string7" )
 
 </details>
 
-### Operators
+Operators
+-----------
 
 <details>
 
@@ -128,7 +131,8 @@ Operators are symbols to tell the code to do things. Here are the operators and 
 
 </details>
 
-### Arrays
+Arrays
+-----------
 
 <details>
 
@@ -291,7 +295,14 @@ It is always helpful to refer to an [ascii-table](http://www.asciitable.com/). T
 
 </details>
 
-### Comments
+Comments
+---------------
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
 
 Comments are a way to type something without having it checked for errors or be compiled. It is meant to leave notes for yourself and others.
 
@@ -308,7 +319,10 @@ Comments are a way to type something without having it checked for errors or be 
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
-### Structs
+</details>
+
+Structs
+------------
 
 <details>
 
@@ -407,7 +421,8 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 </details>
 
-### Execution Flow
+Execution Flow
+--------------------------
 
 <details>
 
@@ -415,8 +430,8 @@ In the first line of code, we made ```student``` become a struct with the functi
 
 <br/>
 
-wait statement
--------------------
+### wait statement
+
 
 <details>
 
@@ -437,8 +452,8 @@ Of special note is the script error "script runtime warning: potential infinite 
 
 </details>
 
-If statements
----------------------
+### If statements
+
 
 <details>
 
@@ -471,7 +486,7 @@ if ( !isDefined( a ) || !isDefined( b ) ) // if either a or b has yet to be decl
 ```
 
 
-The "||" operator represents the concept of or. So in the above example if either a is not defined or b is not defined, then the statment becomes true. An interesting note is that if a is not defined, then whter b is defined will not be checked, as the expression is already known to be true. The expression could be equivalently written using the and operator "&&":
+The "||" operator represents the concept of or. So in the above example if either a is not defined or b is not defined, then the statment becomes true. An interesting note is that if a is not defined, then whether b is defined will not be checked, as the expression is already known to be true. The expression could be equivalently written using the and operator "&&":
 
 ```
 // again, if either a or b has yet to be declared, this time using a slightly different logic
