@@ -399,6 +399,79 @@ Let us look at ```AddTwoNumbers()``` definition. This function returns a value, 
 Going to the ```init()``` function, we first create two variables: ```firstInt``` (which has the value 2) and ```secondInt``` (value of 3). Next we have the variable ```someNumber``` which is given a value: ```AddTwoNumbers(firstInt, secondInt)```. What is happening here is that ```firstInt``` and ```secondInt``` are being passed into ```AddTwoNumbers()``` and the result (in this case was 5) is stored in the variable ```someNumber```.
 
 
+**Note: You can make functions with optional inputs (parameters)**
+
+``` 
+
+init()
+{
+  wait 5;
+
+  firstInt = 2;
+  secondInt = 3;
+
+  someNumber = AddTwoOrThreeNumbers(firstInt, secondInt); //here i called the function omitting the last parameter
+
+  iPrintLnBold(someNumber);
+  
+}
+
+
+AddTwoOrThreeNumbers( number1, number2, number3)
+{
+  opt_number3 = 0; //default value used if number 3 does not exist
+
+  if (isDefined(number3))
+  {
+    opt_number3 = number3;
+  }
+
+  return number1 + number2 + opt_number3;
+
+}
+
+```
+
+**Output:**
+
+```5```
+
+First, let us look at the definition of ```AddTwoOrThreeNumbers()```. We created a variable called ```opt_number3```. This variable is used to store the default value in the case that the optional paramter ```number3``` is not defined. The next line we test if ```number3``` is defined. If ```number3``` is defined (passed to the function) then its value will be copied into ```opt_number3```. If ```number3``` is not defined (not passed to the function), then ```opt_number3``` will still have the default value of 0. Lastly we return the sum of ```number1```,```number2```, and ```opt_number3```.
+
+Inside init() we define two variables: ```firstInt``` and ```secondInt```. Next we pass ```firstInt``` and ```secondInt``` into ```AddTwoOrThreeNumbers()```, omitting (not including) a third parameter as it is optional. ```AddTwoOrThreeNumbers()``` returns the sum of these numbers and that value is stored into the variable ```someNumber```. We then print to the screen the value of ```someNumber```. 
+
+**Note: You cannot omit( not include) a parameter that is sandwiched between two included parameters**
+
+```
+
+init()
+{
+  wait 5;
+
+  firstInt = 2;
+  secondInt = 3;
+
+  someNumber = AddTwoOrThreeNumbers(firstInt, ,secondInt); //This causes a compile error, you cannot omit the second parameter here
+
+  iPrintLnBold(someNumber);
+  
+}
+
+
+AddTwoOrThreeNumbers( number1, number2, number3) //the second parameter is required here
+{
+  opt_number3 = 0;
+
+  if (isDefined(number3))
+  {
+    opt_number3 = number3;
+  }
+
+  return number1 + number2 + opt_number3;
+
+}
+
+```
 
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
