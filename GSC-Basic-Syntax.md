@@ -98,9 +98,9 @@ Operators are symbols to tell the code to do things. Here are the operators and 
 
 <= ( Less than or Equal to operator - Check is the thing on the left is less than or equal to the thing on the right, if that is the case it returns true )
 
-> ( More than operator - Checks if the thing on the left is more than the type of the right, if that is the case it returns true)
+\> ( More than operator - Checks if the thing on the left is more than the type of the right, if that is the case it returns true)
 
->= ( More than or Equal to operator - Check is the thing on the left is more than or equal to the thing on the right, if that is the case it returns true )
+\>= ( More than or Equal to operator - Check is the thing on the left is more than or equal to the thing on the right, if that is the case it returns true )
 
 
 <<
@@ -122,9 +122,11 @@ Operators are symbols to tell the code to do things. Here are the operators and 
 
 
 
-</details>
+
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
 ### Arrays
 
