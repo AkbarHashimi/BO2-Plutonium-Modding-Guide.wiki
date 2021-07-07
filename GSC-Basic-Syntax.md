@@ -499,7 +499,7 @@ if ( !( isDefined( a ) && isDefined( b ) ) )
 
 ```
 
-All expressions in an and operation must be true for the entire expression to be true, thus similarly to the or operator, if ```a``` is determined to not be defined, whether ```b``` is defined will not be checked as the expression is already known to be false. 
+All expressions in an "and" operation must be true for the entire expression to be true, thus similarly to the or operator, if ```a``` is determined to not be defined, we will not be checking whether or not ```b``` is defined as the expression is already known to be false. 
 
 </details>
 
