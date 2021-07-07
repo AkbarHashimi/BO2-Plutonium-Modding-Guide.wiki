@@ -544,6 +544,40 @@ Rather than use a long series of if-else-if statements, the switch statement wil
 
 </details>
 
+### for loop
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+The for loop is typically used to perform the same set of statements on a series of items. It takes three expressions as input separated by semicolons (all 3 of which are optional, though the semicolons are not), the initialization expression (to initialize variables as needed), the continuation check expression (an expression which if true will cause the script within the for loop's braces to execute again, otherwise we exit the for loop, and execution will continue on past it), and the post execution step (the opportunity to perform variable incrementing or other such loop maintenance just after the loop has been executed, but just before the continuation check occurs):
+
+```
+// starting off with idx equal to 0, and iterating as long as it is less than the number of elements
+// in the weaponslist array, increasing idx by 1 on each iteration
+for( idx = 0; idx < weaponsList.size; idx++ )
+{
+    weapon = weaponsList[idx];
+    if ( weapon == "none" )
+        continue; // skip the remainder of this for loop, but continue iterating
+    if ( weapon == "claymore" )
+        continue; // skip the remainder of this for loop, but continue iterating
+    if ( weapon == "claymore_detonator" )
+        continue; // skip the remainder of this for loop, but continue iterating
+					
+    self switchToWeapon( weapon ); 
+    break; // leave the for loop
+}
+```
+
+This for loop will start by setting idx to 0 (initialization expression is run), check if that value is less than the size of the weaponsList and if so run the code in the braces (continuation check), then increase the value of idx by 1 and check against the size again (post execution step), repeating this entire process (with the exception of the initializing of idx to 0, which only occurs once) until the continuation check is false.
+
+We also see two additional keywords that may be used in a for loop. The break statement immediately leaves the for loop and execution goes on past it. The continue statement skips the remainder of execution within the loop, moving directly to the post execution step.
+
+</details>
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
