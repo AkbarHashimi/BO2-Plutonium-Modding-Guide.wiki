@@ -578,6 +578,41 @@ We also see two additional keywords that may be used in a for loop. The break st
 
 </details>
 
+### while loop
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+A while loop is functionally very similar to a for loop, in fact a for loop can be made functionally equivalent to a while loop by omitting the initialization and post execution step. A while loop simply tests a single expression and as long as that expression is true, the body of the while loop will execute, and this will repeat until that expression is false:
+
+```
+index = 3;
+while ( index ) // as long as index is true, which is as long as it is not zero
+{
+    iprintlnbold( "index is currently " + index ); // prints the given string to the screen
+    index--; // decrease the value of index by 1
+}
+
+iprintlnbold( "done" ); // prints the given string to the screen
+```
+**Output:**
+
+```
+index is currently 3
+index is currently 2
+index is currently 1
+done
+```
+Also note that the continue and break statements are valid for the while loop and function the same way as in a for loop.
+
+
+
+
+</details>
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
