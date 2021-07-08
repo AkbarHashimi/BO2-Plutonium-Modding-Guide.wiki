@@ -753,6 +753,97 @@ Threads
 
 <br/>
 
+
+Threads allow mutiple paths of execution to run in the same server frame, and they can wait until a certain event occurs, do some processing, and then either end themselves, or wait again for the next event they care about. They are very simple to create, you simply define a function as you normally would, and then launch the thread using the name of that function:
+
+```
+// declare the function foo that is intended for use as a thread
+foo()
+{
+    for ( ; ; ) // this for loop continues forever
+    {
+        do_stuff();
+        wait 5;
+    }
+}
+
+thread foo(); // start up a thread, using the function foo as the basis of the thread
+```
+
+In this example the thread foo will call the do_stuff() function every 5 seconds for the remainder of the level. 
+
+### self
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+When a thread is run on a particular variable, say the player, a trigger, or perhaps a struct, that variable can be referenced from within the thread using the self variable:
+
+```
+// declare the function foo_self that is intended for use as a thread that runs on a specific object
+foo_self()
+{
+    for ( ; ; ) // this for loop continues forever
+    {
+        self moveto(self.origin + (0, 0, 5), .05); // self is the object the thread is run on
+        wait 0.05;
+    }
+}
+
+// start up a thread, using the function foo_self as the basis of the thread, and run it on elevator
+elevator thread foo_self();
+
+```
+
+Here, we have run the foo_self() thread on an entity named elevator, and the thread causes it to smoothly rise 5 units every server frame by referencing it through the self variable 
+
+</details>
+
+### notifies, waittills, endOns
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+While a thread can be made to execute until completion and then end, the most typical use of a thread is for processing that you want to occur repeatedly throughout the level or until some event occurs. In the examples we've seen so far, the threads use an infinite for loop and run until the level is complete. Now we'll see how we can use Waittills and EndOns to control when threads execute and stop. Each of these statements take a string as their parameter, are run on some variable (be it level, player, an entity, or a struct), and are triggered by a corresponding call to notify run on that same variable with the same string as its parameter. Let's see how we could use these statements to cause an elevator to rise 100 units at the player's command:
+
+```
+rise()
+{
+    // declare that this thread should end if the notify "death" is sent on self
+    self endOn( "death" );
+
+    for ( ; ; )
+    {
+        self waittill( "rise" ); // wait until the notify "rise is sent on self
+        for ( count = 20; count; count-- )
+        {
+            self moveto(self.origin + (0, 0, 5), .05);
+            wait 0.05;
+        }
+        self notify( "rise done" ); // send the notify "rise done" on self
+    }
+}
+
+elevator thread rise();
+
+// later on the player presses the up button:
+elevator notify( "rise" );
+elevator waittill( "rise done" );
+```
+
+This rise() thread waits until something notifies the elevator it was attached to, causing it to wake up and start executing. Once it has completed moving the elevator, it sends a notify back through the elevator that it is done. The thread begins with an endOn("death") statement, which will cause the thread to cease if the elevator is ever destroyed. 
+
+</details>
+
+
+
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
