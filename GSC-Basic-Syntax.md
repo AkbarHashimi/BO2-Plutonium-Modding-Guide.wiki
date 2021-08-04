@@ -81,48 +81,15 @@ Operators
 
 <br/>
 
-Operators are symbols to tell the code to do things. Here are the operators and what they do:
+Operators are symbols used to manipulate (do an operation on) data.
 
-|| ( OR operator - Makes the whole statement true if at least one of the statements on the left or right is true)
+### Math Operators
 
-&& ( AND operator - Makes it so that both conditions on the left and right of it must be true for the whole statement to be true)
-
-| & ^
-
-== ( Equal operator - Checks if two things are equal and returns true if they are equal )
-
-=== 
-
-!= ( Not Equal operator - Checks if two things are not equal and returns true if they are NOT equal )
-
-!==
-
-< ( Less than operator - Checks if the thing on the left is less than the type of the right, if that is the case it returns true)
-
-<= ( Less than or Equal to operator - Check is the thing on the left is less than or equal to the thing on the right, if that is the case it returns true )
-
-\> ( More than operator - Checks if the thing on the left is more than the type of the right, if that is the case it returns true)
-
-\>= ( More than or Equal to operator - Check is the thing on the left is more than or equal to the thing on the right, if that is the case it returns true )
-
-
-<<
->>
-+ - *
-/ % ! ~ = ->
-++
---
-|=
-^=
-&=
-<<=
->>=
-+=
--=
-*=
-/=
-%=
-
+\+ **addition** <br/>
+\- **subtraction** <br/>
+\* **multiplication** <br/>
+\/ **division** <br/>
+\% **modulus** <br/>
 
 
 
