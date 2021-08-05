@@ -105,6 +105,44 @@ Operators are symbols used to manipulate (do an operation on) data.
 \^\= **bitwise xor with assignment** <br/>
 \&\=  **bitwise and with assignment** <br/>
 
+### Assignment Operators
+
+Assignment operators assign a value, for example: ``` var_int = 5;```, here we assigned the value of ```5``` to the variable called ```var_int```. <br/>
+<br/>
+
+\=  **assignment operator** <br/>
+\++ **post increment** <br/>
+\-- **post decrement** <br/>
+\+= **addition with assignment** <br/>
+\-= **subtraction with assignment** <br/>
+\*= **multiplication with assignment** <br/>
+\/= **division with assignment** <br/>
+\%= **modulus with assignment** <br/>
+
+\<<= **Shift left with assignment** <br/>
+\>>= **shift right with assignment** <br/>
+\|\= **bitwise or with assignment** <br/>
+\^\= **bitwise xor with assignment** <br/>
+\&\=  **bitwise and with assignment** <br/>
+
+### Boolean Operators
+
+Used for true/false statements. Example ``` if var_int == 5 iPrintLnBold("var_int is equal to 5")``` this tests if ```var_int``` is equal to ```5``` and if that is true, then we display on the screen ```var_int is equal to 5```.
+
+|| - Boolean or
+&& - Boolean and
+== - evaluate equality
+=== - super equality. True only if both sides are same type and same value.
+!= - evaluate inequality.
+!== - super inequality. True only if both sides are different types or same type and different
+values.
+< - less than.
+> - greater than
+<= - less than or equal to
+>= - greater than or equal to
+! – Boolean not
+
+
 
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
