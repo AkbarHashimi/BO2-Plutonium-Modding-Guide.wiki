@@ -69,6 +69,18 @@ if ( var_compound_string == "test_string7" )
 
 ```
 
+**Note:** Variables can be global (which can be used in all threads without needing to be called) by using the ```level```:
+
+``` level.var_int = 100; ``` this created a variable ```var_int``` that is globally accessible as its owned by the level.
+
+**Note:** Variables can be assigned to entities:
+
+``` entity.variable = data ```
+
+**Example:**
+``` player.health = 100;```
+
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
