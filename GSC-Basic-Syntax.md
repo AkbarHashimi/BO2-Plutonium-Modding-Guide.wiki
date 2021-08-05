@@ -322,7 +322,7 @@ Comments
 <br/>
 
 Comments are a way to type something without having it checked for errors or be compiled. It is meant to leave notes for yourself and others.
-It can also be used to temporarily disable lines of code without the need to delete those lines of code and rewrite them if found to necessary.
+It can also be used to temporarily disable lines of code without the need to delete those lines of code and rewrite them.
 
 ```
 
