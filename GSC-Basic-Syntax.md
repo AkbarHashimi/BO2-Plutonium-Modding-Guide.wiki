@@ -774,6 +774,33 @@ AddTwoOrThreeNumbers( number1, number2, number3) //the second parameter is requi
 
 ```
 
+### Functions can be Threaded or Called
+<br/>
+
+
+**Calling a Function**
+<br/>
+
+When a function is called, the code within that function will run, and the rest of the program will have to wait until the function is finished to continue.
+
+**Threading a Function**
+<br/>
+When a function is threaded, this means that the function will continue to run in the background and the program may still continue. You will learn more about threads later in this guide.
+
+<br/>
+
+**Example**
+
+```
+  function(); //the script will stop at this line and carry out function() before going down to... 
+  thread function2(); //this will start function2() and carry on to execute 'ent moveZ'
+  function3();
+```
+
+Basically ```function()``` when its called will run all its code, **then** ```function2``` will be threaded and then ```function3`` can be run now without waiting for ```function2``` to complete.
+
+
+
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
@@ -789,7 +816,7 @@ Threads
 <br/>
 
 
-Threads allow mutiple paths of execution to run in the same server frame, and they can wait until a certain event occurs, do some processing, and then either end themselves, or wait again for the next event they care about. They are very simple to create, you simply define a function as you normally would, and then launch the thread using the name of that function:
+Threads allow multiple paths of execution to run in the same server frame, and they can wait until a certain event occurs, do some processing, and then either end themselves, or wait again for the next event they care about. They are very simple to create, you simply define a function as you normally would, and then launch the thread using the name of that function:
 
 ```
 // declare the function foo that is intended for use as a thread
