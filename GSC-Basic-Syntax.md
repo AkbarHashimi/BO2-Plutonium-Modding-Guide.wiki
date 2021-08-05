@@ -957,11 +957,11 @@ You can also make it so your variable is part of your message:
 
 ``` 
     var_int  = 1;
-    iPrintLnBold("the variable var_int has a value of " + var_int);
+    iPrintLnBold("the variable var_int has a value of " + var_int + " and that's awesome!);
 ```
 
 Output:
-``` the variable var_int has a value of 1 ```
+``` the variable var_int has a value of 1 and that's awesome!```
 
 </details>
 
