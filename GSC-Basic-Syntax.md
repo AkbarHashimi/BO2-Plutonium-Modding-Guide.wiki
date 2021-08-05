@@ -85,61 +85,61 @@ Operators are symbols used to manipulate (do an operation on) data.
 
 ### Math Operators
 
-\+ **addition** <br/>
-\- **subtraction** <br/>
-\* **multiplication** <br/>
-\/ **division** <br/>
-\% **modulus** <br/>
+```+``` **addition** <br/>
+```-``` **subtraction** <br/>
+```*``` **multiplication** <br/>
+```/``` **division** <br/>
+```%``` **modulus** <br/>
 
 ### Bitwise Operators (Advanced Stuff)
 
-<< **shift left** <br/>
-\>> **shift right** <br/>
-\<<= **Shift left with assignment** <br/>
-\>>= **shift right with assignment** <br/>
-\|  **bitwise or** <br/>
-\&  **bitwise and** <br/> 
-\^  **bitwise xor** <br/>
-\~  **bitwise not** <br/>
-\|\= **bitwise or with assignment** <br/>
-\^\= **bitwise xor with assignment** <br/>
-\&\=  **bitwise and with assignment** <br/>
+```<<``` **shift left** <br/>
+```>>``` **shift right** <br/>
+```<<=``` **Shift left with assignment** <br/>
+```>>=``` **shift right with assignment** <br/>
+```|```  **bitwise or** <br/>
+```&```  **bitwise and** <br/> 
+```^```  **bitwise xor** <br/>
+```~```  **bitwise not** <br/>
+```|=``` **bitwise or with assignment** <br/>
+```^=``` **bitwise xor with assignment** <br/>
+```&=```  **bitwise and with assignment** <br/>
 
 ### Assignment Operators
 
 Assignment operators assign a value, for example: ``` var_int = 5;```, here we assigned the value of ```5``` to the variable called ```var_int```. <br/>
 <br/>
 
-\=  **assignment operator** <br/>
-\++ **post increment** <br/>
-\-- **post decrement** <br/>
-\+= **addition with assignment** <br/>
-\-= **subtraction with assignment** <br/>
-\*= **multiplication with assignment** <br/>
-\/= **division with assignment** <br/>
-\%= **modulus with assignment** <br/>
+```=```  **assignment operator** <br/>
+```++``` **post increment** <br/>
+```--``` **post decrement** <br/>
+```+=``` **addition with assignment** <br/>
+```-=``` **subtraction with assignment** <br/>
+```*=``` **multiplication with assignment** <br/>
+```/=``` **division with assignment** <br/>
+```%=``` **modulus with assignment** <br/>
 
-\<<= **Shift left with assignment** <br/>
-\>>= **shift right with assignment** <br/>
-\|\= **bitwise or with assignment** <br/>
-\^\= **bitwise xor with assignment** <br/>
-\&\=  **bitwise and with assignment** <br/>
+```<<=``` **Shift left with assignment** <br/>
+```>>=``` **shift right with assignment** <br/>
+```|=``` **bitwise or with assignment** <br/>
+```^=``` **bitwise xor with assignment** <br/>
+```&=```  **bitwise and with assignment** <br/>
 
 ### Boolean Operators
 
 Used for true/false statements. Example ``` if var_int == 5 iPrintLnBold("var_int is equal to 5")``` this tests if ```var_int``` is equal to ```5``` and if that is true, then we display on the screen ```var_int is equal to 5```.
 
-|| **Boolean or** <br/>
-&& **Boolean and** <br/>
-== **evaluate equality** <br/>
-=== **super equality. True only if both sides are same type and same value.** <br/>
-!= **evaluate inequality.** <br/>
-!== **super inequality. True only if both sides are different types or same type and different values.** <br/>
-< **less than** <br/>
-\> **greater than** <br/>
-<= **less than or equal to** <br/>
-\>= **greater than or equal to** <br/>
-! **Boolean not** <br/>
+```||``` **Boolean or** <br/>
+```&&``` **Boolean and** <br/>
+```==``` **evaluate equality** <br/>
+```===``` **super equality. True only if both sides are same type and same value.** <br/>
+```!=``` **evaluate inequality.** <br/>
+```!==``` **super inequality. True only if both sides are different types or same type and different values.** <br/>
+```<``` **less than** <br/>
+```>``` **greater than** <br/>
+```<=``` **less than or equal to** <br/>
+```>=``` **greater than or equal to** <br/>
+```!``` **Boolean not** <br/>
 
 
 
