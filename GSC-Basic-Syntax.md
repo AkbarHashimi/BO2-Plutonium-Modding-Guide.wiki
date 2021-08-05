@@ -91,6 +91,19 @@ Operators are symbols used to manipulate (do an operation on) data.
 \/ **division** <br/>
 \% **modulus** <br/>
 
+### Bitwise Operators (Advanced Stuff)
+
+<< **shift left** <br/>
+\>> **shift right** <br/>
+\<<= **Shift left with assignment** <br/>
+\>>= **shift right with assignment** <br/>
+\|  **bitwise or** <br/>
+\&  **bitwise and** <br/> 
+\^  **bitwise xor** <br/>
+\~  **bitwise not** <br/>
+\|\= **bitwise or with assignment** <br/>
+\^\= **bitwise xor with assignment** <br/>
+\&\=  **bitwise and with assignment** <br/>
 
 
 
