@@ -129,18 +129,17 @@ Assignment operators assign a value, for example: ``` var_int = 5;```, here we a
 
 Used for true/false statements. Example ``` if var_int == 5 iPrintLnBold("var_int is equal to 5")``` this tests if ```var_int``` is equal to ```5``` and if that is true, then we display on the screen ```var_int is equal to 5```.
 
-|| - Boolean or
-&& - Boolean and
-== - evaluate equality
-=== - super equality. True only if both sides are same type and same value.
-!= - evaluate inequality.
-!== - super inequality. True only if both sides are different types or same type and different
-values.
-< - less than.
-> - greater than
-<= - less than or equal to
->= - greater than or equal to
-! – Boolean not
+|| **Boolean or** <br/>
+&& **Boolean and** <br/>
+== **evaluate equality** <br/>
+=== **super equality. True only if both sides are same type and same value.** <br/>
+!= **evaluate inequality.** <br/>
+!== **super inequality. True only if both sides are different types or same type and different values.** <br/>
+< **less than** <br/>
+> **greater than** <br/>
+<= **less than or equal to** <br/>
+>= **greater than or equal to** <br/>
+! **Boolean not** <br/>
 
 
 
