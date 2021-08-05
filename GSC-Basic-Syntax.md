@@ -52,7 +52,7 @@ GSC is loosely-typed, meaning when you create a new variable (also know as **dec
 
 **Special Case: Undefined Type**:
 
-In GSC, if a variable does not exist or is not initialized (contains data in it), the data type of that variable is undefined. This is usually used to prevent errors and crashes by checking if a variable exists or does not contain data anymore before attempting to use that variable.
+In GSC, if a variable (or entity) does not exist or is not initialized (contains data in it), the data type of that variable is undefined. This is usually used to prevent errors and crashes by checking if a variable exists or does not contain data anymore before attempting to use that variable.
 
 **Some types are able to be used together:**
 
