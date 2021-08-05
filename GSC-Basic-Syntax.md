@@ -4,6 +4,7 @@ Topics:
 
 
 - [Variables](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#variables)
+- [Entities](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#entities)
 - [Operators](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#operators)
 - [Arrays](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#arrays)
 - [Comments](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#comments)
@@ -67,6 +68,22 @@ if ( var_compound_string == "test_string7" )
     return true;
 
 ```
+
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
+
+Entities
+----------
+
+<details>
+
+<summary> Click to Expand </summary>
+
+<br/>
+
+These are objects that are used in maps, and can be referenced in the script. Entities include players, dropped guns, objectives, script_models, etc.
+They can be referenced using their their targetname or classname that has been set within the map.
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
