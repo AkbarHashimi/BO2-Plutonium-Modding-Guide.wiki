@@ -136,9 +136,9 @@ Used for true/false statements. Example ``` if var_int == 5 iPrintLnBold("var_in
 != **evaluate inequality.** <br/>
 !== **super inequality. True only if both sides are different types or same type and different values.** <br/>
 < **less than** <br/>
-> **greater than** <br/>
+\> **greater than** <br/>
 <= **less than or equal to** <br/>
->= **greater than or equal to** <br/>
+\>= **greater than or equal to** <br/>
 ! **Boolean not** <br/>
 
 
