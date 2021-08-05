@@ -12,6 +12,7 @@ Topics:
 - [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#execution-flow)
 - [Functions](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#functions)
 - [Threads](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#threads)
+- [Output](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#output)
 
 
 Variables
@@ -919,6 +920,48 @@ This rise() thread waits until something notifies the elevator it was attached t
 
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
+
+Output
+-----------
+
+<details>
+
+<summary> Click to Expand </summary>
+<br/>
+
+To show a message on the screen for a player or everyone, there are two main ways to do this:
+Using ```iPrintLn()``` and ```iPrintLnBold()``` functions.
+
+```iPrintLn()``` gives a message on the lower left part of the screen and it is quite small.
+```iPrintLnBold()``` gives a big message at the top center of the screen.
+
+You can call either of these functions on a single player:
+``` player iPrintLnBold(stringMessage); ``` where ```player``` is a specific player, ```stringMessage``` is a variable that contains some message.
+
+Or you can not do that:
+``` iPrintLnBold(stringMessage); ```
+When you don't call the function on a certain player, it will show the message to everyone.
+
+Another useful thing is that you can print variables values on screen:
+```  
+     var_int = 1;
+     iPrintLnBold(var_int);
+```
+
+Output:
+``` 1 ```
+
+You can also make it so your variable is part of your message:
+
+``` 
+    var_int  = 1;
+    iPrintLnBold("the variable var_int has a value of " + var_int);
+```
+
+Output:
+``` the variable var_int has a value of 1 ```
 
 </details>
 
