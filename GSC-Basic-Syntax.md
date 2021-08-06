@@ -885,34 +885,19 @@ Here, we have run the foo_self() thread on an entity named elevator, and the thr
 
 <br/>
 
-While a thread can be made to execute until completion and then end, the most typical use of a thread is for processing that you want to occur repeatedly throughout the level or until some event occurs. In the examples we've seen so far, the threads use an infinite for loop and run until the level is complete. Now we'll see how we can use Waittills and EndOns to control when threads execute and stop. Each of these statements take a string as their parameter, are run on some variable (be it level, player, an entity, or a struct), and are triggered by a corresponding call to notify run on that same variable with the same string as its parameter. Let's see how we could use these statements to cause an elevator to rise 100 units at the player's command:
+**Notifies**
 
-```
-rise()
-{
-    // declare that this thread should end if the notify "death" is sent on self
-    self endOn( "death" );
+Notifies are basically signals sent onto a variable. They are used to trigger code to run. Notifies take a string as their parameter.
 
-    for ( ; ; )
-    {
-        self waittill( "rise" ); // wait until the notify "rise is sent on self
-        for ( count = 20; count; count-- )
-        {
-            self moveto(self.origin + (0, 0, 5), .05);
-            wait 0.05;
-        }
-        self notify( "rise done" ); // send the notify "rise done" on self
-    }
-}
+**Waittills**
 
-elevator thread rise();
+Waittills basically force the code run in a function to stop and **wait till** a certain notify is sent to the variable we are using.
 
-// later on the player presses the up button:
-elevator notify( "rise" );
-elevator waittill( "rise done" );
-```
+**EndOns**
 
-This rise() thread waits until something notifies the elevator it was attached to, causing it to wake up and start executing. Once it has completed moving the elevator, it sends a notify back through the elevator that it is done. The thread begins with an endOn("death") statement, which will cause the thread to cease if the elevator is ever destroyed. 
+Example of Notifies, Waittills, and endOns:
+
+``` 
 
 </details>
 
