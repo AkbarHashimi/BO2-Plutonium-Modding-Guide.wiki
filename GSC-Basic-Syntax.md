@@ -895,7 +895,37 @@ Waittills basically force the code run in a function to stop and **wait till** a
 
 **EndOns**
 
+Endon is a way to end a thread or a level upon receiving a certain notify.
+
 Example of Notifies, Waittills, and endOns:
+
+``` 
+init()
+{
+  wait 5;
+  level countToThree();
+}
+
+countToThree()
+{
+  self endon("end_script");
+  var_int = 0;
+  
+  for (;;)
+  {
+    if ( var_int == 3)
+    {
+      iPrintLnBold("finishing script");
+      self notify("end_script");
+    }
+    var_int = var_int + 1;
+    iPrintLnBold(var_int);
+    wait 1;
+  }
+
+  
+}
+   
 
 ``` 
 
