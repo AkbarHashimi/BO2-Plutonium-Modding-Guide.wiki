@@ -109,8 +109,9 @@ There are many ways to get a reference to an entity.
 
 1. get entity by number
 
-2. 
+``` entity = GetEntByNum(entnum) ``` Here is the function ```GetEntByNum()```. This function returns an entity and accepts an entity number as a parameter. The code i showed above is where an entity is stored in the variable ```entity``` by using the function ```GetEntByNum()```.
 
+2. 
 
 </details>
 
