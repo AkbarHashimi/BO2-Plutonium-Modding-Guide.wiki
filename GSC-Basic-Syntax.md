@@ -98,6 +98,22 @@ Entities
 These are objects that are used in maps, and can be referenced in the script. Entities include players, dropped guns, objectives, script_models, etc.
 They can be referenced using their their targetname or classname that has been set within the map.
 
+### Acquiring Entities
+
+<details>
+
+<summary> Click to Expand </summary>
+<br/>
+
+There are many ways to get a reference to an entity. 
+
+1. get entity by number
+
+2. 
+
+
+</details>
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
