@@ -903,6 +903,7 @@ Example of Notifies, Waittills, and endOns:
 init()
 {
   wait 5;
+  level thread sayLetsGooo();
   level countToThree();
 }
 
@@ -925,9 +926,39 @@ countToThree()
 
   
 }
+
+sayLetsGooo()
+{
+  self waittill("end_script");
+  iPrintLnBold("Lets GOOO");
+
+}
    
 
 ``` 
+
+Output:
+```
+1
+2
+3
+finishing script
+Lets GOOO
+```
+
+Explanation:
+
+1. First ```init()``` is ran first, all scripts need an ```init()``` function to run. Inside this function, we thread the```sayLetsGooo()```function.
+ 
+2. ```sayLetsGooo()``` function **waits till** the ```"end_script"``` notify is sent to the level.
+
+3. in ```init()``` we call the function ```countToThree()``` on the level. Inside the function, we say that the function ** ends** when the ```"end_script"``` notify is sent on the level. We then loop and print to the screen the value of ```var_int``` until we have counted to 3. When 
+```var_int == 3``` then the notify ```"end_script"``` is sent on ```self``` which is the level here. Since the level has received the notify ```"end_script"```, now ```countToThree()``` will **end**, meaning the function stopped running and now we are done with it.
+
+4. Next, since the ```"end_script"``` notify is sent to the level, ```sayLetsGooo()``` function stops waiting and continues. 
+The function then prints to the screen ```Lets GOOO```. 
+
+Summary: **Notify** is sent onto a variable (like an entity, player, level, etc). **Waittill** is used to pause a function and wait until the notify is sent to that variable. **endOn** is used to end a threaded function or level when the variable receives the notify.
 
 </details>
 
