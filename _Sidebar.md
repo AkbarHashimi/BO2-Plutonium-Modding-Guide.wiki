@@ -8,6 +8,6 @@
 
 ### Dvars
 
-- [DVAR Tutorial](DVAR-Tutorial)  
-- [DVAR List](DVAR-List) 
+- [Dvar Tutorial](Dvar-Tutorial)  
+- [Dvar List](Dvar-List)
 
