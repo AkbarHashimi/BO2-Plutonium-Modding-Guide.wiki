@@ -113,6 +113,19 @@ There are many ways to get a reference to an entity.
 
 2. get entity using key value pair
 
+Every entity has a key-value pair used to reference that entity. 
+To get an entity you use the ```getent()``` function. 
+
+Pattern:
+``` getent("value as a string", "key as a string") ```
+
+Example:
+``` getent("elevator","targetname") ``` where ```elevator``` is value, ```targetname``` is key.
+
+If there are multiple objects of the same name:
+``` getentarray("value", "key")```
+
+The key's are "targetname", "classname", "target", or "script_noteworthy" depending on the entity.
 
 
 </details>
