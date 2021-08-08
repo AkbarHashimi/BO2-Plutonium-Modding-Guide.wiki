@@ -130,6 +130,65 @@ The key's are "targetname", "classname", "target", or "script_noteworthy" depend
 
 </details>
 
+### Entities and member variables
+
+<details>
+
+<summary> Click to Expand </summary>
+<br/>
+
+Entities are structs. Some of the member variables include the key-value pairs discussed above. Remember that you can always test for whether a given key is present on an entity with the isDefined function. 
+
+code example:
+```
+ent.origin = (100, 0, 0);
+
+if ( !isDefined( enemy.script_noteworthy ) )
+{
+    enemy.ignoreme = false;
+}
+else
+{
+    enemy.ignoreme = enemy.script_noteworthy;
+}
+```
+
+</details>
+
+### Entities and functions
+
+<details>
+
+<summary> Click to Expand <summary>
+<br/>
+
+A large quantity of the built-in script functions require an entity to act upon, resulting in the following syntax:
+
+```level.player playsoundtoplayer( "grenade_nearby_warning" );```
+
+Here the soundalias "grenade_nearby_warning" will be played emanating from the player. Of course we can still pass entities to functions as input parameters if we need to:
+
+```level.player playsoundtoplayer( "grenade_nearby_warning", teammate );```
+
+This time the "grenade_nearby_warning" is heard only by the entity named teammate, but still emanating from the player because that is the entity that the function was called on.
+
+
+</details>
+
+### Entities and threads
+
+<details>
+
+<summary> Click to Expand <summary>
+<br/>
+
+Finally, one of the most common methods of using an entity is to create a thread which runs on it. Much like calling a function on an entity, you simply precede the thread declaration with the entity variable:
+
+```elevator thread rise();```
+
+
+</details>
+
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
