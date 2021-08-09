@@ -26,3 +26,4 @@ Here is a directory of all the things you need to learn about GSC:
 - mikz#3664
 - Ultimateman#9753
 - ZECxR3ap3r#2112
+- Bandit#0710
