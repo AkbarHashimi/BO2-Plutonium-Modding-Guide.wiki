@@ -23,7 +23,7 @@
 | Death Machine  | 34  | 0  | 69  |
 | DSR 50  | dsr50_zm  | Dead Specimen Reactor 5000  | dsr50_upgraded_zm  |
 | Executioner  | 42  | 0  | 69  |
-| FAL  | 34  | 0  | 69  |
+| FAL  | fnfal_zm  | WN  | fnfal_upgraded_zm  |
 | Five-seven  | fiveseven_zm    | Ultra  | fiveseven_upgraded_zm, |
 | Five-seven Dual Wield  | fivesevendw_zm, fivesevenlh_zm  | Ultra & Violet   | fivesevendw_upgraded_zm, fivesevenlh_upgraded_zm  |
 | Galil  | 34  | 0  | 69  |
