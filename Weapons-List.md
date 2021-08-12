@@ -16,12 +16,12 @@
 | Barrett M82A1  | barretm82_zm  | Macro Annihilator   | barretm82_upgraded_zm  |
 | Blundergat  | blundergat_zm  | The Sweeper  | blundergat_upgraded_zm  |
 | Acid Gat  | blundersplat_zm, blundersplat_explosive_dart_zm (explosive used for pap'ed acid gat), blundersplat_bullet_zm   | Vitriolic Withering  | blundersplat_upgraded_zm   |
-| Bowie Knife  | 42  | 0  | 69  |
+| Bowie Knife  | bowie_knife_zm  | N/A  | N/A |
 | Chicom CQB  | 34  | 0  | 69  |
-| Claymore  | 69  | 0  | 69  |
+| Claymore  | claymore_zm  | N/A  | N/A  |
 | Colt M16A1  | 42  | 0  | 69  |
 | Death Machine  | 34  | 0  | 69  |
-| DSR 50  | 69  | 0  | 69  |
+| DSR 50  | dsr50_zm  | Dead Specimen Reactor 5000  | dsr50_upgraded_zm  |
 | Executioner  | 42  | 0  | 69  |
 | FAL  | 34  | 0  | 69  |
 | Five-seven  | 69  | 0  | 69  |
@@ -40,8 +40,8 @@
 | M1216  | 69  | 0  | 69  |
 | M1911  | 42  | 0  | 69  |
 | M1927  | 34  | 0  | 69  |
-| Mauser C96  | 34  | 0  | 69  |
-| Monkey Bomb  | 69  | 0  | 69  |
+| Mauser C96  | c96_zm  | BOOMHILDA  | c96_upgraded_zm  |
+| Monkey Bomb  | cymbal_monkey_zm  | N/A  | N/A  |
 | MP5  | 42  | 0  | 69  |
 | MP-40  | 34  | 0  | 69  |
 | MTAR  | 69  | 0  | 69  |
@@ -56,7 +56,7 @@
 | Ray Gun Mark II  | 42  | 0  | 69  |
 | Remington New Model Army  | 34  | 0  | 69  |
 | S12  | 34  | 0  | 69  |
-| SMR  | 69  | 0  | 69  |
+| SMR  | 69  | SM1L3R  | dualoptic_saritch_upgraded_zm  |
 | Semtex  | 42  | 0  | 69  |
 | SCAR-H  | 34  | 0  | 69  |
 | STG-44  | 42  | 0  | 69  |
@@ -65,6 +65,12 @@
 | Type 25  | 69  | 0  | 69  |
 | Uzi  | 42  | 0  | 69  |
 | War Machine  | 34  | 0  | 69  |
-
+| Hell's Retriever  | bouncing_tomahawk_zm  | Hell's Redeemer  | (?)  |
+| (no name)  | electrocuted_hands_zm  | N/A  | N/A  |
+| G-Strike  | beacon_zm  | N/A  | N/A  |
+| WEAPON_DEFAULTWEAPON  | defaultweapon_mp | N/A  | N/A  |
+| EMP Grenade | emp_grenade_zm | N/A  | N/A  |
+| Maxis Drone | equip_dieseldrone_zm | N/A  | N/A  |
+| Electric Trap | equip_electrictrap_zm | N/A  | N/A  |
 </details>
 
