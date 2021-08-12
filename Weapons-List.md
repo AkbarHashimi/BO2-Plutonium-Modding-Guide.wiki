@@ -12,7 +12,7 @@
 | AN-94  | an94_zm  | Actuated Neutralizer 94000   | an94_upgraded_zm  |
 | B23R  | beretta93r_zm, beretta93r_extclip_zm   | B34R   | beretta93r_upgraded_zm, beretta93r_extclip_upgraded_zm   |
 | Ballista | ballista_zm  | Infused Arbalest  | ballista_upgraded_zm  |
-| Ballistic Knife  | 42  | 0  | 69  |
+| Ballistic Knife  | knife_ballistic_zm, knife_ballistic_no_melee_zm, knife_ballistic_bowie_zm | The Krauss Refribrillator  | knife_ballistic_upgraded_zm, knife_ballistic_no_melee_upgraded_zm, knife_ballistic_bowie_upgraded_zm  |
 | Barrett M82A1  | barretm82_zm  | Macro Annihilator   | barretm82_upgraded_zm  |
 | Blundergat  | blundergat_zm  | The Sweeper  | blundergat_upgraded_zm  |
 | Acid Gat  | blundersplat_zm, blundersplat_explosive_dart_zm (explosive used for pap'ed acid gat), blundersplat_bullet_zm   | Vitriolic Withering  | blundersplat_upgraded_zm   |
