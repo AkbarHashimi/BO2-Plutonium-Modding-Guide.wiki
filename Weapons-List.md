@@ -22,16 +22,16 @@
 | Colt M16A1  | 42  | 0  | 69  |
 | Death Machine  | 34  | 0  | 69  |
 | DSR 50  | dsr50_zm  | Dead Specimen Reactor 5000  | dsr50_upgraded_zm  |
-| Executioner  | 42  | 0  | 69  |
+| Executioner  | judge_zm  | Voice of Justice  | judge_upgraded_zm  |
 | FAL  | fnfal_zm  | WN  | fnfal_upgraded_zm  |
 | Five-seven  | fiveseven_zm    | Ultra  | fiveseven_upgraded_zm, |
 | Five-seven Dual Wield  | fivesevendw_zm, fivesevenlh_zm  | Ultra & Violet   | fivesevendw_upgraded_zm, fivesevenlh_upgraded_zm  |
-| Galil  | 34  | 0  | 69  |
+| Galil  | galil_zm  | Lemantation  | galil_upgraded_zm  |
 | Galvaknuckles  | 69  | 0  | 69  |
-| EMP Grenade  | 42  | 0  | 69  |
-| HAMR  | 34  | 0  | 69  |
+| EMP Grenade | emp_grenade_zm | N/A  | N/A  |
+| HAMR  | hamr_zm  | SLDG HAMR  | hamr_upgraded_zm  |
 | Hell's Retriever  | 69  | 0  | 69  |
-| KAP-40  | 42  | 0  | 69  |
+| KAP-40  | kard_zm  | Karmic Atom Perforator-4000  | kard_upgraded_zm  |
 | KSG  | 34  | 0  | 69  |
 | LSAT  | 34  | 0  | 69  |
 | M8A1  | 69  | 0  | 69  |
@@ -70,8 +70,8 @@
 | (no name)  | electrocuted_hands_zm  | N/A  | N/A  |
 | G-Strike  | beacon_zm  | N/A  | N/A  |
 | WEAPON_DEFAULTWEAPON  | defaultweapon_mp | N/A  | N/A  |
-| EMP Grenade | emp_grenade_zm | N/A  | N/A  |
 | Maxis Drone | equip_dieseldrone_zm | N/A  | N/A  |
 | Electric Trap | equip_electrictrap_zm | N/A  | N/A  |
+| Frag Grenade | frag_grenade_zm | N/A  | N/A  |
 </details>
 
