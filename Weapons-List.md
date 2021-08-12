@@ -15,7 +15,7 @@
 | Ballistic Knife  | 42  | 0  | 69  |
 | Barrett M82A1  | barretm82_zm  | Macro Annihilator   | barretm82_upgraded_zm  |
 | Blundergat  | blundergat_zm  | The Sweeper  | blundergat_upgraded_zm  |
-| (Acid Gat?)  | blundersplat_zm, blundersplat_explosive_dart_zm, blundersplat_bullet_zm   | (?)  | blundersplat_upgraded_zm   |
+| Acid Gat  | blundersplat_zm, blundersplat_explosive_dart_zm, blundersplat_bullet_zm   | Vitriolic Withering  | blundersplat_upgraded_zm   |
 | Bowie Knife  | 42  | 0  | 69  |
 | Chicom CQB  | 34  | 0  | 69  |
 | Claymore  | 69  | 0  | 69  |
