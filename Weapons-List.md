@@ -1,21 +1,14 @@
 ### Zombies
 
 
-**Pack A Punch Guns**
+**Regular Guns**
 
 <details>
 
 <summary> Click to Expand </summary>
 <br/>
 
-</details>
 
-**Not Pack A Punch Guns**
-
-<details>
-
-<summary> Click to Expand </summary>
-<br/>
 
 </details>
 
