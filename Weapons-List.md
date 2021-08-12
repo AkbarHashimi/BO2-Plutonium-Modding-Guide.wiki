@@ -24,8 +24,8 @@
 | DSR 50  | dsr50_zm  | Dead Specimen Reactor 5000  | dsr50_upgraded_zm  |
 | Executioner  | 42  | 0  | 69  |
 | FAL  | 34  | 0  | 69  |
-| Five-seven  | fiveseven_zm, fivesevendw_zm, fivesevenlh_zm   | Ultra  | fiveseven_upgraded_zm, fivesevendw_upgraded_zm, fivesevenlh_upgraded_zm |
-| Five-seven Dual Wield  | 42  | Ultra & Violet   | 69  |
+| Five-seven  | fiveseven_zm,  fivesevenlh_zm   | Ultra  | fiveseven_upgraded_zm,  fivesevenlh_upgraded_zm |
+| Five-seven Dual Wield  | fivesevendw_zm  | Ultra & Violet   | fivesevendw_upgraded_zm  |
 | Galil  | 34  | 0  | 69  |
 | Galvaknuckles  | 69  | 0  | 69  |
 | EMP Grenade  | 42  | 0  | 69  |
