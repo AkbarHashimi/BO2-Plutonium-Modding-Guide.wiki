@@ -24,8 +24,8 @@
 | DSR 50  | dsr50_zm  | Dead Specimen Reactor 5000  | dsr50_upgraded_zm  |
 | Executioner  | 42  | 0  | 69  |
 | FAL  | 34  | 0  | 69  |
-| Five-seven  | 69  | 0  | 69  |
-| Five-seven Dual Wield  | 42  | 0  | 69  |
+| Five-seven  | fiveseven_zm, fivesevendw_zm, fivesevenlh_zm   | Ultra  | fiveseven_upgraded_zm, fivesevendw_upgraded_zm, fivesevenlh_upgraded_zm |
+| Five-seven Dual Wield  | 42  | Ultra & Violet   | 69  |
 | Galil  | 34  | 0  | 69  |
 | Galvaknuckles  | 69  | 0  | 69  |
 | EMP Grenade  | 42  | 0  | 69  |
@@ -55,6 +55,7 @@
 | Remington 870 MCS  | 870mcs_zm  | Refitted-870 Mechanical Cranium Sequencer   | 870mcs_upgraded_zm  |
 | Ray Gun Mark II  | 42  | 0  | 69  |
 | Remington New Model Army  | 34  | 0  | 69  |
+| Skorpion EVO   | evoskorpion_zm  | Evolved Death Stalker   | evoskorpion_upgraded_zm  |
 | S12  | 34  | 0  | 69  |
 | SMR  | 69  | SM1L3R  | dualoptic_saritch_upgraded_zm  |
 | Semtex  | 42  | 0  | 69  |
