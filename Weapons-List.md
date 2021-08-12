@@ -10,13 +10,15 @@
 
 | Unpacked Name (in-game)      |  Unpacked Name (GSC-name) | Packed Name (in-game) | packed Name (GSC-name) |
 | ------------- | ------------- | ------------- | ------------- |
-| AK-47  | 69  | 0  | 69  |
-| AK74u  | 42  | 0  | 69  |
-| AN-94  | 34  | 0  | 69  |
-| B23R  | 69  | 0  | 69  |
+| AK-47  | ak47_zm  | Reznov's Revenge   | ak47_upgraded_zm  |
+| AK74u  | ak74u_zm, ak74u_extclip_zm (another version)  | AK74fu2   | ak74u_upgraded_zm, ak74u_extclip_upgraded_zm  |
+| AN-94  | an94_zm  | Actuated Neutralizer 94000   | an94_upgraded_zm  |
+| B23R  | beretta93r_zm, beretta93r_extclip_zm  | B34R   | beretta93r_upgraded_zm, beretta93r_extclip_upgraded_zm  |
+| Ballista | ballista_zm  | Infused Arbalest  | ballista_upgraded_zm  |
 | Ballistic Knife  | 42  | 0  | 69  |
-| Barrett M82A1  | 34  | 0  | 69  |
-| Blundergat  | 69  | 0  | 69  |
+| Barrett M82A1  | barretm82_zm  | Macro Annihilator   | barretm82_upgraded_zm  |
+| Blundergat  | blundergat_zm  | The Sweeper  | blundergat_upgraded_zm  |
+| (Acid Gat?)  | blundersplat_zm, blundersplat_explosive_dart_zm, blundersplat_bullet_zm   | (?)  | blundersplat_upgraded_zm   |
 | Bowie Knife  | 42  | 0  | 69  |
 | Chicom CQB  | 34  | 0  | 69  |
 | Claymore  | 69  | 0  | 69  |
@@ -53,7 +55,7 @@
 | RPD  | 42  | 0  | 69  |
 | RPG  | 34  | 0  | 69  |
 | Ray Gun  | 34  | 0  | 69  |
-| Remington 870 MCS  | 69  | 0  | 69  |
+| Remington 870 MCS  | 870mcs_zm  | Refitted-870 Mechanical Cranium Sequencer   | 870mcs_upgraded_zm  |
 | Ray Gun Mark II  | 42  | 0  | 69  |
 | Remington New Model Army  | 34  | 0  | 69  |
 | S12  | 34  | 0  | 69  |
