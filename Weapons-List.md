@@ -30,10 +30,10 @@
 | Galvaknuckles  | 69  | 0  | 69  |
 | EMP Grenade | emp_grenade_zm | N/A  | N/A  |
 | HAMR  | hamr_zm  | SLDG HAMR  | hamr_upgraded_zm  |
-| Hell's Retriever  | 69  | 0  | 69  |
+| Hell's Retriever  | bouncing_tomahawk_zm  | Hell's Redeemer  | (?)  |
 | KAP-40  | kard_zm  | Karmic Atom Perforator-4000  | kard_upgraded_zm  |
-| KSG  | 34  | 0  | 69  |
-| LSAT  | 34  | 0  | 69  |
+| KSG  | ksg_zm  | Mist Maker  | ksg_upgraded_zm  |
+| LSAT  | lsat_zm  | FSIRT  | lsat_upgraded_zm  |
 | M8A1  | 69  | 0  | 69  |
 | M14  | 42  | 0  | 69  |
 | M27  | 34  | 0  | 69  |
@@ -66,7 +66,6 @@
 | Type 25  | 69  | 0  | 69  |
 | Uzi  | 42  | 0  | 69  |
 | War Machine  | 34  | 0  | 69  |
-| Hell's Retriever  | bouncing_tomahawk_zm  | Hell's Redeemer  | (?)  |
 | (no name)  | electrocuted_hands_zm  | N/A  | N/A  |
 | G-Strike  | beacon_zm  | N/A  | N/A  |
 | WEAPON_DEFAULTWEAPON  | defaultweapon_mp | N/A  | N/A  |
