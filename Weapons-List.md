@@ -1,13 +1,6 @@
 ### Zombies
 
 
-**Regular Guns**
-
-<details>
-
-<summary> Click to Expand </summary>
-<br/>
-
 | Unpacked Name (in-game)      |  Unpacked Name (GSC-name) | Packed Name (in-game) | packed Name (GSC-name) |
 | ------------- | ------------- | ------------- | ------------- |
 | AK-47  | ak47_zm  | Reznov's Revenge   | ak47_upgraded_zm  |
@@ -68,19 +61,6 @@
 | Type 25  | 69  | 0  | 69  |
 | Uzi  | 42  | 0  | 69  |
 | War Machine  | 34  | 0  | 69  |
-
-
-
-</details>
-
-**Wonder Weapons**
-
-<details>
-
-<summary> Click to Expand </summary>
-<br/>
-
-</details>
 
 
 
