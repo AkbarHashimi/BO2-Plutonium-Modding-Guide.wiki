@@ -1,5 +1,9 @@
 ### Zombies
 
+<details>
+
+<summary> Click to Expand </summary>
+<br/>
 
 | Unpacked Name (in-game)      |  Unpacked Name (GSC-name) | Packed Name (in-game) | packed Name (GSC-name) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -62,5 +66,5 @@
 | Uzi  | 42  | 0  | 69  |
 | War Machine  | 34  | 0  | 69  |
 
-
+</details>
 
