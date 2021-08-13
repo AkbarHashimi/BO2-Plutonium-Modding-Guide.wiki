@@ -35,7 +35,7 @@
 | KSG  | ksg_zm  | Mist Maker  | ksg_upgraded_zm  |
 | LSAT  | lsat_zm  | FSIRT  | lsat_upgraded_zm  |
 | M8A1  | 69  | 0  | 69  |
-| M14  | 42  | 0  | 69  |
+| M14  | m14_zm  | Mnesia  | m14_upgraded_zm  |
 | M27  | 34  | 0  | 69  |
 | M1216  | 69  | 0  | 69  |
 | M1911  | 42  | 0  | 69  |
