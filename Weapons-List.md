@@ -72,5 +72,6 @@
 | Maxis Drone | equip_dieseldrone_zm | N/A  | N/A  |
 | Electric Trap | equip_electrictrap_zm | N/A  | N/A  |
 | Frag Grenade | frag_grenade_zm | N/A  | N/A  |
+| Jet Gun | jetgun_zm | (?) | jetgun_upgraded_zm (?) |
 </details>
 
