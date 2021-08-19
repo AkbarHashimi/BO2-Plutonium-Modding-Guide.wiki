@@ -3,7 +3,7 @@
 
 ### Basics
 
-- [GSC basic syntax](GSC-Basic-Syntax)  
+- [GSC basics](GSC-Basics)  
 - [GSC Examples](GSC-Examples-to-Learn-From) 
 
 ### Dvars
