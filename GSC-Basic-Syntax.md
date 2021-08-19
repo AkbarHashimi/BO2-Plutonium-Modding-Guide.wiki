@@ -969,11 +969,10 @@ elevator thread foo_self();
 
 Here, we have run the foo_self() thread on an entity named elevator, and the thread causes it to smoothly rise 5 units every server frame by referencing it through the self variable 
 
-
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 </details>
 
-[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 notifies, waittills, endOns
 ------------------------------
@@ -1059,12 +1058,9 @@ The function then prints to the screen ```Lets GOOO```.
 
 Summary: **Notify** is sent onto a variable (like an entity, player, level, etc). **Waittill** is used to pause a function and wait until the notify is sent to that variable. **endOn** is used to end a threaded function or level when the variable receives the notify.
 
-</details>
-
-
-
-
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
+
+</details>
 
 
 Output
