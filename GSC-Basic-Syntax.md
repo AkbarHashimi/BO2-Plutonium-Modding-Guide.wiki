@@ -938,6 +938,8 @@ thread foo(); // start up a thread, using the function foo as the basis of the t
 
 In this example the thread foo will call the do_stuff() function every 5 seconds for the remainder of the level. 
 
+</details>
+
 self
 ------------------
 
@@ -967,7 +969,11 @@ elevator thread foo_self();
 
 Here, we have run the foo_self() thread on an entity named elevator, and the thread causes it to smoothly rise 5 units every server frame by referencing it through the self variable 
 
+
+
 </details>
+
+[go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
 notifies, waittills, endOns
 ------------------------------
@@ -1060,7 +1066,6 @@ Summary: **Notify** is sent onto a variable (like an entity, player, level, etc)
 
 [go to the top](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#topics)
 
-</details>
 
 Output
 -----------
