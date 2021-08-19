@@ -6,7 +6,7 @@ Here is a directory of all the things you need to learn about GSC:
 
 ## GSC:
 
-- [GSC basic syntax](GSC-Basic-Syntax)  
+- [GSC basics](GSC-Basics)  
 - [GSC Examples](GSC-Examples-to-Learn-From) 
 
 <br/>
