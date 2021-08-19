@@ -3,18 +3,18 @@ Topics:
 ------------
 
 
-- [Variables](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#variables)
-- [Entities](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#entities)
-- [Operators](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#operators)
-- [Arrays](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#arrays)
-- [Comments](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#comments)
-- [Structs](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#structs)
-- [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#execution-flow)
-- [Functions](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#functions)
-- [Threads](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#threads)
-- [self](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#self)
-- [notifies, waittills, endOns](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basic-Syntax#notifies-waittills-endons)
-- [Output](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basic-Syntax#output)
+- [Variables](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#variables)
+- [Entities](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#entities)
+- [Operators](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#operators)
+- [Arrays](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#arrays)
+- [Comments](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#comments)
+- [Structs](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#structs)
+- [Execution Flow](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#execution-flow)
+- [Functions](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basics#functions)
+- [Threads](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#threads)
+- [self](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#self)
+- [notifies, waittills, endOns](https://github.com/Snakelegendary/BO2-Plutonium-Modding-Guide/wiki/GSC-Basicsx#notifies-waittills-endons)
+- [Output](https://github.com/Snakelegendary/BO2-plutonium-gsc-guide/wiki/GSC-Basics#output)
 
 
 Variables
