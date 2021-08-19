@@ -19,8 +19,8 @@
 | Bowie Knife  | bowie_knife_zm  | N/A  | N/A |
 | Chicom CQB  | 34  | 0  | 69  |
 | Claymore  | claymore_zm  | N/A  | N/A  |
-| Colt M16A1  | 42  | 0  | 69  |
-| Death Machine  | 34  | 0  | 69  |
+| Colt M16A1  | m16_zm  | Skullcrusher | m16_gl_upgraded_zm  |
+| Death Machine  | minigun_alcatraz_zm  | Meat Grinder  | minigun_alcatraz_upgraded_zm  |
 | DSR 50  | dsr50_zm  | Dead Specimen Reactor 5000  | dsr50_upgraded_zm  |
 | Executioner  | judge_zm  | Voice of Justice  | judge_upgraded_zm  |
 | FAL  | fnfal_zm  | WN  | fnfal_upgraded_zm  |
@@ -38,12 +38,13 @@
 | M14  | m14_zm  | Mnesia  | m14_upgraded_zm  |
 | M27  | 34  | 0  | 69  |
 | M1216  | 69  | 0  | 69  |
-| M1911  | 42  | 0  | 69  |
+| M1911  | m1911_zm  | Mustang & Sally  | m1911_upgraded_zm, m1911lh_upgraded_zm  |
 | M1927  | 34  | 0  | 69  |
 | Mauser C96  | c96_zm  | BOOMHILDA  | c96_upgraded_zm  |
+| MP-40  | mp40_zm, mp40_stalker_zm (diff version,fast ads walk speed)  | The Afterburner  | mp40_upgraded_zm, mp40_stalker_upgraded_zm  |
 | Monkey Bomb  | cymbal_monkey_zm  | N/A  | N/A  |
-| MP5  | 42  | 0  | 69  |
-| MP-40  | 34  | 0  | 69  |
+| MP5  | mp5k_zm  | MP115 Kollider  | mp5k_upgraded_zm  |
+| MG08/15  | mg08_zm  | Magna Collider  | mg08_upgraded_zm  |
 | MTAR  | 69  | 0  | 69  |
 | Olympia  | 42  | 0  | 69  |
 | Paralyzer  | 34  | 0  | 69  |
@@ -65,7 +66,7 @@
 | Time Bomb  | 34  | 0  | 69  |
 | Type 25  | 69  | 0  | 69  |
 | Uzi  | 42  | 0  | 69  |
-| War Machine  | 34  | 0  | 69  |
+| War Machine  | m32_zm | Dystopic Demolisher  | m32_upgraded_zm |
 | (no name)  | electrocuted_hands_zm  | N/A  | N/A  |
 | G-Strike  | beacon_zm  | N/A  | N/A  |
 | WEAPON_DEFAULTWEAPON  | defaultweapon_mp | N/A  | N/A  |
