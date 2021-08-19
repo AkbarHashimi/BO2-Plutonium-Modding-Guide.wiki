@@ -938,7 +938,8 @@ thread foo(); // start up a thread, using the function foo as the basis of the t
 
 In this example the thread foo will call the do_stuff() function every 5 seconds for the remainder of the level. 
 
-### self
+self
+------------------
 
 <details>
 
@@ -968,7 +969,8 @@ Here, we have run the foo_self() thread on an entity named elevator, and the thr
 
 </details>
 
-### notifies, waittills, endOns
+notifies, waittills, endOns
+------------------------------
 
 <details>
 
