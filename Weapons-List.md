@@ -17,7 +17,7 @@
 | Blundergat  | blundergat_zm  | The Sweeper  | blundergat_upgraded_zm  |
 | Acid Gat  | blundersplat_zm, blundersplat_explosive_dart_zm (explosive used for pap'ed acid gat), blundersplat_bullet_zm   | Vitriolic Withering  | blundersplat_upgraded_zm   |
 | Bowie Knife  | bowie_knife_zm  | N/A  | N/A |
-| Chicom CQB  | 34  | 0  | 69  |
+| Chicom CQB  | qcw05_zm  | Chicom Cataclismic Quadruple Burst  | qcw05_upgraded_zm, sf_qcw05_upgraded_zm (select fire)  |
 | Claymore  | claymore_zm  | N/A  | N/A  |
 | Colt M16A1  | m16_zm  | Skullcrusher | m16_gl_upgraded_zm  |
 | Death Machine  | minigun_alcatraz_zm  | Meat Grinder  | minigun_alcatraz_upgraded_zm  |
@@ -27,7 +27,7 @@
 | Five-seven  | fiveseven_zm    | Ultra  | fiveseven_upgraded_zm, |
 | Five-seven Dual Wield  | fivesevendw_zm, fivesevenlh_zm  | Ultra & Violet   | fivesevendw_upgraded_zm, fivesevenlh_upgraded_zm  |
 | Galil  | galil_zm  | Lemantation  | galil_upgraded_zm  |
-| Galvaknuckles  | 69  | 0  | 69  |
+| Galvaknuckles  | tazer_knuckles_zm  | N/A  | N/A  |
 | EMP Grenade | emp_grenade_zm | N/A  | N/A  |
 | HAMR  | hamr_zm  | SLDG HAMR  | hamr_upgraded_zm  |
 | Hell's Retriever  | bouncing_tomahawk_zm  | Hell's Redeemer  | (?)  |
@@ -37,7 +37,7 @@
 | M8A1  | 69  | 0  | 69  |
 | M14  | m14_zm  | Mnesia  | m14_upgraded_zm  |
 | M27  | 34  | 0  | 69  |
-| M1216  | 69  | 0  | 69  |
+| M1216  | srm1216_zm  | Mesmerizer  | srm1216_upgraded_zm  |
 | M1911  | m1911_zm  | Mustang & Sally  | m1911_upgraded_zm, m1911lh_upgraded_zm  |
 | M1927  | 34  | 0  | 69  |
 | Mauser C96  | c96_zm  | BOOMHILDA  | c96_upgraded_zm  |
@@ -45,24 +45,24 @@
 | Monkey Bomb  | cymbal_monkey_zm  | N/A  | N/A  |
 | MP5  | mp5k_zm  | MP115 Kollider  | mp5k_upgraded_zm  |
 | MG08/15  | mg08_zm  | Magna Collider  | mg08_upgraded_zm  |
-| MTAR  | 69  | 0  | 69  |
-| Olympia  | 42  | 0  | 69  |
-| Paralyzer  | 34  | 0  | 69  |
-| PDW-57  | 34  | 0  | 69  |
-| Python  | 69  | 0  | 69  |
-| RPD  | 42  | 0  | 69  |
+| MTAR  | tar21_zm  | Malevolent Toxonomic Anodized Redeemer  | tar21_upgraded_zm  |
+| Olympia  | rottweil72_zm  | Hades  | rottweil72_upgraded_zm  |
+| Paralyzer  | slowgun_zm  | Petrifier  | slowgun_upgraded_zm  |
+| PDW-57  | pdw57_zm  | Predictive Death Wish 57000  | pdw57_upgraded_zm  |
+| Python  | python_zm  |  Cobra  | python_upgraded_zm  |
+| RPD  | rpd_zm  | Relativistic Punishment Device  | rpd_upgraded_zm  |
 | RPG  | 34  | 0  | 69  |
-| Ray Gun  | 34  | 0  | 69  |
+| Ray Gun  | ray_gun_zm  | Porter's X2 Ray Gun  | ray_gun_upgraded_zm  |
 | Remington 870 MCS  | 870mcs_zm  | Refitted-870 Mechanical Cranium Sequencer   | 870mcs_upgraded_zm  |
-| Ray Gun Mark II  | 42  | 0  | 69  |
-| Remington New Model Army  | 34  | 0  | 69  |
+| Ray Gun Mark II  | raygun_mark2_zm  | Porter's Mark II Ray Gun | raygun_mark2_upgraded_zm  |
+| Remington New Model Army  | rnma_zm  | SASSAFRAS  | rnma_upgraded_zm  |
 | Skorpion EVO   | evoskorpion_zm  | Evolved Death Stalker   | evoskorpion_upgraded_zm  |
-| S12  | 34  | 0  | 69  |
-| SMR  | 69  | SM1L3R  | dualoptic_saritch_upgraded_zm  |
+| S12  | saiga12_zm  | Synthetic Dozen  | saiga12_upgraded_zm  |
+| SMR  | saritch_zm  | SM1L3R  | saritch_upgraded_zm, dualoptic_saritch_upgraded_zm  |
 | Semtex  | 42  | 0  | 69  |
-| SCAR-H  | 34  | 0  | 69  |
-| STG-44  | 42  | 0  | 69  |
-| SVU-AS  | 34  | 0  | 69  |
+| SCAR-H  | scar_zm  | ARGARTHAN REAPER  | scar_upgraded_zm |
+| STG-44  | mp44_zm  | Spatz-447+  | mp44_upgraded_zm  |
+| SVU-AS  | svu_zm  | Shadowy Veil Utilizer  | svu_upgraded_zm  |
 | Time Bomb  | 34  | 0  | 69  |
 | Type 25  | 69  | 0  | 69  |
 | Uzi  | 42  | 0  | 69  |
