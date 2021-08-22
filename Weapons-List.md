@@ -30,16 +30,16 @@
 | Galvaknuckles  | tazer_knuckles_zm  | N/A  | N/A  |
 | EMP Grenade | emp_grenade_zm | N/A  | N/A  |
 | HAMR  | hamr_zm  | SLDG HAMR  | hamr_upgraded_zm  |
-| Hell's Retriever  | bouncing_tomahawk_zm  | Hell's Redeemer  | (?)  |
+| Hell's Retriever  | bouncing_tomahawk_zm  | Hell's Redeemer  | upgraded_tomahawk_zm  |
 | KAP-40  | kard_zm  | Karmic Atom Perforator-4000  | kard_upgraded_zm  |
 | KSG  | ksg_zm  | Mist Maker  | ksg_upgraded_zm  |
 | LSAT  | lsat_zm  | FSIRT  | lsat_upgraded_zm  |
-| M8A1  | 69  | 0  | 69  |
+| M8A1  | xm8_zm  | Micro Aerator  | xm8_upgraded_zm  |
 | M14  | m14_zm  | Mnesia  | m14_upgraded_zm  |
 | M27  | 34  | 0  | 69  |
 | M1216  | srm1216_zm  | Mesmerizer  | srm1216_upgraded_zm  |
 | M1911  | m1911_zm  | Mustang & Sally  | m1911_upgraded_zm, m1911lh_upgraded_zm  |
-| M1927  | 34  | 0  | 69  |
+| M1927  | thompson_zm  | Speakeasy  | thompson_upgraded_zm  |
 | Mauser C96  | c96_zm  | BOOMHILDA  | c96_upgraded_zm  |
 | MP-40  | mp40_zm, mp40_stalker_zm (diff version,fast ads walk speed)  | The Afterburner  | mp40_upgraded_zm, mp40_stalker_upgraded_zm  |
 | Monkey Bomb  | cymbal_monkey_zm  | N/A  | N/A  |
@@ -51,7 +51,7 @@
 | PDW-57  | pdw57_zm  | Predictive Death Wish 57000  | pdw57_upgraded_zm  |
 | Python  | python_zm  |  Cobra  | python_upgraded_zm  |
 | RPD  | rpd_zm  | Relativistic Punishment Device  | rpd_upgraded_zm  |
-| RPG  | 34  | 0  | 69  |
+| RPG  | usrpg_zm  | Rocket Propelled Grievance  | usrpg_upgraded_zm  |
 | Ray Gun  | ray_gun_zm  | Porter's X2 Ray Gun  | ray_gun_upgraded_zm  |
 | Remington 870 MCS  | 870mcs_zm  | Refitted-870 Mechanical Cranium Sequencer   | 870mcs_upgraded_zm  |
 | Ray Gun Mark II  | raygun_mark2_zm  | Porter's Mark II Ray Gun | raygun_mark2_upgraded_zm  |
@@ -59,13 +59,13 @@
 | Skorpion EVO   | evoskorpion_zm  | Evolved Death Stalker   | evoskorpion_upgraded_zm  |
 | S12  | saiga12_zm  | Synthetic Dozen  | saiga12_upgraded_zm  |
 | SMR  | saritch_zm  | SM1L3R  | saritch_upgraded_zm, dualoptic_saritch_upgraded_zm  |
-| Semtex  | 42  | 0  | 69  |
+| Semtex  | sticky_grenade_zm  | N/A  | N/A  |
 | SCAR-H  | scar_zm  | ARGARTHAN REAPER  | scar_upgraded_zm |
 | STG-44  | mp44_zm  | Spatz-447+  | mp44_upgraded_zm  |
 | SVU-AS  | svu_zm  | Shadowy Veil Utilizer  | svu_upgraded_zm  |
-| Time Bomb  | 34  | 0  | 69  |
-| Type 25  | 69  | 0  | 69  |
-| Uzi  | 42  | 0  | 69  |
+| Time Bomb  | time_bomb_zm, time_bomb_detonator_zm  | N/A  | N/A  |
+| Type 25  | type95_zm  | Strain 25  | type95_upgraded_zm  |
+| Uzi  | uzi_zm  | 0  | uzi_upgraded_zm  |
 | War Machine  | m32_zm | Dystopic Demolisher  | m32_upgraded_zm |
 | (no name)  | electrocuted_hands_zm  | N/A  | N/A  |
 | G-Strike  | beacon_zm  | N/A  | N/A  |
