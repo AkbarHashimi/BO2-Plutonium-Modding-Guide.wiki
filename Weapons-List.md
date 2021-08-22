@@ -36,7 +36,7 @@
 | LSAT  | lsat_zm  | FSIRT  | lsat_upgraded_zm  |
 | M8A1  | xm8_zm  | Micro Aerator  | xm8_upgraded_zm  |
 | M14  | m14_zm  | Mnesia  | m14_upgraded_zm  |
-| M27  | 34  | 0  | 69  |
+| M27  | hk416_zm,   | Mystifier  | hk416_upgraded_zm  |
 | M1216  | srm1216_zm  | Mesmerizer  | srm1216_upgraded_zm  |
 | M1911  | m1911_zm  | Mustang & Sally  | m1911_upgraded_zm, m1911lh_upgraded_zm  |
 | M1927  | thompson_zm  | Speakeasy  | thompson_upgraded_zm  |
