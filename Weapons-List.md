@@ -65,7 +65,7 @@
 | SVU-AS  | svu_zm  | Shadowy Veil Utilizer  | svu_upgraded_zm  |
 | Time Bomb  | time_bomb_zm, time_bomb_detonator_zm  | N/A  | N/A  |
 | Type 25  | type95_zm  | Strain 25  | type95_upgraded_zm  |
-| Uzi  | uzi_zm  | 0  | uzi_upgraded_zm  |
+| Uzi  | uzi_zm  | Uncle Gal  | uzi_upgraded_zm  |
 | War Machine  | m32_zm | Dystopic Demolisher  | m32_upgraded_zm |
 | (no name)  | electrocuted_hands_zm  | N/A  | N/A  |
 | G-Strike  | beacon_zm  | N/A  | N/A  |
